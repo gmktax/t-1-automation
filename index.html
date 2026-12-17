@@ -3,7 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>GMK Document Studio — tax certificates and bank statements</title>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%2064%2064%22%3E%3Cdefs%3E%3ClinearGradient%20id%3D%22g%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23b06a73%22/%3E%3Cstop%20offset%3D%22.45%22%20stop-color%3D%22%23f3cdbd%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23a65c66%22/%3E%3C/linearGradient%3E%3ClinearGradient%20id%3D%22f%22%20x1%3D%220%22%20y1%3D%220%22%20x2%3D%221%22%20y2%3D%221%22%3E%3Cstop%20offset%3D%220%22%20stop-color%3D%22%23fae3d8%22/%3E%3Cstop%20offset%3D%221%22%20stop-color%3D%22%23b9737a%22/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath%20d%3D%22M14%204h26l14%2014v38a4%204%200%200%201-4%204H14a4%204%200%200%201-4-4V8a4%204%200%200%201%204-4z%22%20fill%3D%22url%28%23g%29%22%20stroke%3D%22%237d3f4a%22%20stroke-width%3D%221.5%22/%3E%3Cpath%20d%3D%22M40%204v10a4%204%200%200%200%204%204h10z%22%20fill%3D%22url%28%23f%29%22%20stroke%3D%22%237d3f4a%22%20stroke-width%3D%221.5%22%20stroke-linejoin%3D%22round%22/%3E%3Cg%20stroke%3D%22%237d3f4a%22%20stroke-width%3D%223.2%22%20stroke-linecap%3D%22round%22%3E%3Cpath%20d%3D%22M19%2026h26M19%2033h26M19%2040h26M19%2047h18%22/%3E%3C/g%3E%3C/svg%3E">
+<title>GMK Document Studio — certificates, statements and tax tools</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -11,32 +12,43 @@
 /* VOICE: a confident desk application for a CA team: exact, calm, fast to scan.
    IDEA: a filing desk: certificates come in on the left, checked workbooks go out on the right.
    PICTURE: the certificate cards with their check status are the picture; KPI tiles give the batch at a glance.
-   COLOUR and TYPE: GMK navy and sky with one gold accent; Georgia headings, system sans body (offline-safe).
+   COLOUR and TYPE: rose gold on deep plum, blush background; Georgia headings, system sans body (offline-safe).
    LAYOUT: app shell, navy sidebar holding the issuer heads; collapses to a top bar on phones. */
-:root{--navy:#0a1a38;--navy2:#132a55;--navy3:#1d3b9e;--sky:#edf1ff;--sky2:#cfd6e2;--blue:#2f5bea;--gold:#4f8bff;--ink:#0e1a2e;--mut:#5a6a80;--line:#e3e7ef;--bg:#f2f4f9;--card:#fff;
---ok:#e6f5ec;--okt:#137a3d;--ck:#fdf2e1;--ckt:#a85a06;--er:#fdeaea;--ert:#b72424;--grad:linear-gradient(135deg,#0b2a7a 0%,#1f4fd8 55%,#4f8bff 100%);--sh:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.07)}
+:root{--navy:#24161a;--navy2:#3a242b;--navy3:#5c3a42;--sky:#f8ece8;--sky2:#e6cfc8;--blue:#a35d68;--gold:#e3b29b;--ink:#2b1d21;--mut:#7a6267;--line:#eedfda;--bg:#faf5f3;--card:#fff;
+--ok:#e6f5ec;--okt:#137a3d;--ck:#fdf2e1;--ckt:#a85a06;--er:#fdeaea;--ert:#b72424;--grad:linear-gradient(135deg,#7d3f4a 0%,#b06a73 48%,#dba590 100%);--sh:0 1px 2px rgba(16,24,40,.05),0 1px 3px rgba(16,24,40,.07)}
 *{box-sizing:border-box;min-width:0}
 [hidden]{display:none!important}
-body{margin:0;color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;background:radial-gradient(1000px 500px at 0% 0%,#e6ecff 0%,transparent 60%),radial-gradient(900px 500px at 100% 0%,#e3f4f7 0%,transparent 55%),var(--bg);background-attachment:fixed}
-h1,h2,h3{font-family:inherit;font-weight:800;letter-spacing:-.02em;margin:0;line-height:1.15;color:var(--ink);text-wrap:balance}
+body{margin:0;color:var(--ink);font:14px/1.5 Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;-webkit-font-smoothing:antialiased;overflow-x:clip;background:radial-gradient(1000px 500px at 0% 0%,#f6e2dc 0%,transparent 60%),radial-gradient(900px 500px at 100% 0%,#fbeee4 0%,transparent 55%),var(--bg);background-attachment:fixed}
+h1,h2,h3{font-family:Georgia,"Times New Roman",Times,serif;font-weight:700;letter-spacing:-.01em;margin:0;line-height:1.15;color:var(--ink);text-wrap:balance}
 button,input{font:inherit}button{cursor:pointer}
 :focus-visible{outline:3px solid var(--blue);outline-offset:2px;border-radius:6px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
-<div class="shell">
+<div id="gate" role="dialog" aria-modal="true" aria-labelledby="gateT" style="position:fixed;inset:0;z-index:50;display:grid;place-items:center;padding:20px;background:radial-gradient(900px 500px at 0% 0%,#6b3f4a 0%,transparent 60%),var(--navy)">
+  <form id="gateF" style="background:#fff;border-radius:18px;padding:28px 26px;width:min(360px,100%);box-shadow:0 20px 60px rgba(0,0,0,.35);display:grid;gap:14px;text-align:center">
+    <div class="logo" style="margin:0 auto;width:48px;height:48px;font-size:14px">GMK</div>
+    <div><h1 id="gateT" style="font-size:21px">Document Studio</h1><p style="margin:4px 0 0;color:var(--mut);font-size:13.5px">Enter the team password to open.</p></div>
+    <input id="gateP" type="password" inputmode="numeric" autocomplete="current-password" aria-label="Password" placeholder="Password" style="border:1px solid var(--line);border-radius:10px;padding:11px 12px;font-size:16px;text-align:center;letter-spacing:.2em">
+    <p id="gateE" role="alert" style="margin:-4px 0 0;color:var(--ert);font-size:13px;min-height:18px"></p>
+    <button class="btn" type="submit">Open</button>
+  </form>
+</div>
+<div class="shell" inert>
 
 <style>
 .shell{display:grid;grid-template-columns:248px minmax(0,1fr);min-height:100vh}
-.side{background:radial-gradient(700px 400px at 0% 0%,#2443a8 0%,transparent 60%),var(--navy);color:#C9D6EA;padding:22px 16px;display:flex;flex-direction:column;gap:22px;position:sticky;top:0;height:100vh}
+.side{background:radial-gradient(700px 400px at 0% 0%,#6b3f4a 0%,transparent 60%),var(--navy);color:#EBD9D3;padding:22px 16px;display:flex;flex-direction:column;gap:22px;position:sticky;top:0;height:100vh}
 .brand{display:flex;gap:11px;align-items:center;padding:0 6px}
-.logo{width:38px;height:38px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;flex:none;box-shadow:0 8px 20px rgba(47,91,234,.35)}
+.logo{width:38px;height:38px;border-radius:11px;background:var(--grad);display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px;flex:none;box-shadow:0 8px 20px rgba(140,74,82,.38)}
 .brand b{display:block;color:#fff;font-size:16px;line-height:1.2}
-.brand span{font-size:12px;color:#8FA6C8}
-.navlab{font-size:11.5px;color:#7F96BA;padding:0 8px;margin-bottom:-14px}
-.heads{display:flex;flex-direction:column;gap:6px}
-.heads button{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:10px;text-align:left;border:0;background:transparent;color:#C9D6EA;border-radius:12px;padding:10px 10px;min-height:56px;transition:background .15s}
+.brand span{font-size:12px;color:#C9A9A0}
+.navlab{font-size:11.5px;color:#BF9A90;padding:0 8px;margin-bottom:-14px}
+.heads{display:flex;flex-direction:column;gap:4px}
+.grp{font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#BF9A90;padding:10px 10px 2px}
+.grp:first-child{padding-top:0}
+.heads button{display:grid;grid-template-columns:38px minmax(0,1fr) auto;align-items:center;gap:10px;text-align:left;border:0;background:transparent;color:#EBD9D3;border-radius:12px;padding:8px 10px;min-height:52px;transition:background .15s}
 .heads button:hover{background:rgba(255,255,255,.06)}
 .heads button[aria-selected=true]{background:#fff;color:var(--ink);box-shadow:0 4px 14px rgba(0,0,0,.25)}
 .heads .ic{width:38px;height:38px;border-radius:10px;display:grid;place-items:center;font-weight:700;font-size:13px;background:var(--navy3);color:#fff}
@@ -44,28 +56,34 @@ button,input{font:inherit}button{cursor:pointer}
 .heads b{display:block;font-size:15px}.heads small{display:block;font-size:12px;opacity:.75}
 .cnt{font-size:12px;font-weight:700;min-width:24px;text-align:center;padding:1px 7px;border-radius:999px;background:rgba(255,255,255,.12);color:#fff}
 .heads button[aria-selected=true] .cnt{background:var(--sky);color:var(--navy)}
-.sidefoot{margin-top:auto;font-size:12px;color:#8FA6C8;padding:0 8px;display:grid;gap:10px}
+.side{overflow-y:auto}
+.sidefoot{margin-top:auto;font-size:12px;color:#C9A9A0;padding:0 8px;display:grid;gap:10px}
 .lock{display:flex;gap:8px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:10px;padding:10px}
 .lock svg{flex:none;margin-top:2px}
 @media(max-width:860px){
   .shell{grid-template-columns:1fr}
   .side{position:static;height:auto;flex-direction:column;gap:14px;padding:16px}
-  .heads{flex-direction:row}.heads button{flex:1;grid-template-columns:34px minmax(0,1fr) auto;min-height:50px}
+  .heads{flex-direction:row;overflow-x:auto;padding-bottom:4px}.heads button{flex:0 0 auto;width:178px;grid-template-columns:34px minmax(0,1fr) auto;min-height:50px}.grp{display:none}
   .heads .ic{width:34px;height:34px}.navlab,.sidefoot{display:none}
 }
-@media(max-width:560px){.heads{gap:4px}.heads button{grid-template-columns:28px minmax(0,1fr);gap:6px;padding:8px 6px;min-height:46px}.heads .ic{width:28px;height:28px;font-size:11px;border-radius:8px}.heads small,.heads .cnt{display:none}.heads b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
+@media(max-width:560px){.heads{gap:4px}.heads button{width:128px;grid-template-columns:28px minmax(0,1fr);gap:6px;padding:8px 6px;min-height:46px}.heads .ic{width:28px;height:28px;font-size:11px;border-radius:8px}.heads small,.heads .cnt{display:none}.heads b{font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}}
 </style>
 <aside class="side">
   <div class="brand"><div class="logo">GMK</div><div><b>Document Studio</b><span>GMK Super Smart Tools</span></div></div>
-  <div class="navlab">Document type</div>
-  <nav class="heads" role="tablist" aria-label="Document type">
+    <nav class="heads" role="tablist" aria-label="Document type">
+    <div class="grp" role="presentation">Tax certificates</div>
     <button role="tab" id="tab-ey" aria-selected="true" aria-controls="ey"><span class="ic">EY</span><span><b>EY</b><small>F&amp;O and equity</small></span><span class="cnt" data-count="ey">0</span></button>
     <button role="tab" id="tab-dl" aria-selected="false" aria-controls="deloitte"><span class="ic">DT</span><span><b>Deloitte</b><small>Tax advice + annexures</small></span><span class="cnt" data-count="deloitte">0</span></button>
+    <div class="grp" role="presentation">Statements</div>
     <button role="tab" id="tab-kb" aria-selected="false" aria-controls="kotak"><span class="ic">KB</span><span><b>Kotak Bank</b><small>Bank statements</small></span><span class="cnt" data-count="kotak">0</span></button>
+    <button role="tab" id="tab-bf" aria-selected="false" aria-controls="bofa"><span class="ic">BF</span><span><b>BofA CF Statement</b><small>Derivatives statement</small></span><span class="cnt" data-count="bofa">0</span></button>
+    <button role="tab" id="tab-ct" aria-selected="false" aria-controls="citi"><span class="ic">CT</span><span><b>Citi Bank TXT</b><small>Bank statement (.txt)</small></span><span class="cnt" data-count="citi">0</span></button>
+    <div class="grp" role="presentation">Tax tools</div>
+    <button role="tab" id="tab-bs" aria-selected="false" aria-controls="bonus"><span class="ic">BS</span><span><b>Bonus Stripping</b><small>Section 94(8) · XML</small></span></button>
   </nav>
   <div class="sidefoot">
-    <div class="lock"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5" fill="#4f8bff"/><path d="M5 7V5a3 3 0 0 1 6 0v2" stroke="#4f8bff" stroke-width="1.6" fill="none"/></svg><span>Works offline. PDFs and Excel files never leave this computer.</span></div>
-    <span>EY reader v1.0 · Deloitte reader v1.0 · Kotak reader v1.0</span>
+    <div class="lock"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><rect x="3" y="7" width="10" height="7" rx="1.5" fill="#d9a08f"/><path d="M5 7V5a3 3 0 0 1 6 0v2" stroke="#d9a08f" stroke-width="1.6" fill="none"/></svg><span>Works offline. PDFs and Excel files never leave this computer.</span></div>
+    <span>EY v1.0 · Deloitte v1.0 · Kotak v1.0 · BofA CF v1.0 · Citi TXT v1.0 · Bonus Stripping</span>
   </div>
 </aside>
 
@@ -73,6 +91,13 @@ button,input{font:inherit}button{cursor:pointer}
 main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
 .ph{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;flex-wrap:wrap;margin-bottom:20px}
 .ph h1{font-size:clamp(26px,3vw,34px)}
+.ph h1::after{content:"";display:block;width:64px;height:3px;margin-top:10px;border-radius:3px;background:linear-gradient(135deg,#7d3f4a 0%,#b06a73 48%,#dba590 100%)}
+.brand b{font-family:Georgia,"Times New Roman",serif;font-weight:700;letter-spacing:.01em}
+.brand span{letter-spacing:.04em;text-transform:uppercase;font-size:9.5px!important;white-space:nowrap}
+.logo{border:1px solid rgba(255,230,215,.45)}
+.heads button[aria-selected=true]{box-shadow:0 6px 18px rgba(0,0,0,.28),inset 0 0 0 1px #ecc9bb!important}
+.grp{color:#d9a890!important}
+.card,.drop,.kpi{border-color:#efdcd5}
 .ph p{margin:6px 0 0;color:var(--mut);max-width:70ch}
 .sum{margin:-8px 0 16px;color:var(--mut);font-size:13.5px}.sum b{color:var(--ink)}
 .kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px;box-shadow:var(--sh);position:relative;overflow:hidden}
@@ -88,10 +113,10 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
 .drop .btns{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
 .drop.compact{padding:12px 18px;grid-template-columns:auto minmax(0,1fr) auto}
 .drop.compact svg{width:40px;height:40px}.drop.compact h2{font-size:16px}.drop.compact p{display:none}
-.btn{border:0;background:var(--grad);color:#fff;border-radius:10px;padding:9px 16px;min-height:40px;font-weight:600;font-size:13.5px;white-space:nowrap;transition:filter .15s;box-shadow:0 4px 12px rgba(31,79,216,.28)}
+.btn{border:0;background:var(--grad);color:#fff;border-radius:10px;padding:9px 16px;min-height:40px;font-weight:600;font-size:13.5px;white-space:nowrap;transition:filter .15s;box-shadow:0 4px 12px rgba(140,74,82,.30)}
 .btn:hover{filter:brightness(1.08)}
 .btn.alt{background:#fff;color:var(--ink);border:1px solid var(--line);box-shadow:none}
-.btn.alt:hover{background:#f6f8fb;filter:none}
+.btn.alt:hover{background:#fbf5f3;filter:none}
 .btn:disabled{opacity:.4;cursor:not-allowed}
 @media(max-width:700px){.drop{grid-template-columns:1fr;text-align:center}.drop svg{margin:0 auto}.drop .btns{justify-content:center}}
 </style>
@@ -100,7 +125,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
   <div class="ph"><div><h1>EY certificates to Excel</h1><p>F&amp;O and equity certificates from Ernst &amp; Young are recognised automatically. Every workbook is tied back to the totals printed in the PDF.</p></div></div>
   <p class="sum"><b data-k="all">0</b> added · <b data-k="ok">0</b> all checks OK · <b data-k="ck">0</b> to review · <b data-k="lines">0</b> trades / sale lots<span data-k="allS" hidden></span><span data-k="linesS" hidden></span></p>
   <div class="drop" data-r="drop" role="button" tabindex="0" aria-label="Add EY certificate PDFs">
-    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#dbe4ff"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#1d3b9e" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#9DB6D4" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#2f5bea"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#f3dcd5"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#8c4a52" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#dcb7ad" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#b76e79"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
     <div><h2>Drop EY certificate PDFs here</h2><p>One or many PDFs, or a whole month&#39;s folder. Each PDF becomes one Excel file in your standard format.</p></div>
     <div class="btns"><button class="btn" data-r="bFiles" type="button">Choose PDFs</button><button class="btn alt" data-r="bDir" type="button">Choose folder</button></div>
   </div>
@@ -110,7 +135,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
     <div class="seg" role="group" aria-label="Filter">
       <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ck" aria-pressed="false">To review</button><button type="button" data-f="ok" aria-pressed="false">All OK</button><button type="button" data-f="er" aria-pressed="false">Not read</button>
     </div>
-    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#5C6A80" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#5C6A80" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, file or reference" aria-label="Search certificates"></label>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#8a6f74" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#8a6f74" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, file or reference" aria-label="Search certificates"></label>
   </div>
   <div class="list" data-r="list"><div class="empty"><b>No certificates yet</b>Each PDF you add is read in turn, tied back to its printed totals, and turned into one Excel file.</div></div>
   <details class="info"><summary>What each Excel holds</summary><div class="g"><div><b>Summary</b><span>Letter details, capital gains summary as printed, reconciliations and the checks list.</span></div><div><b>Transactions</b><span>Every F&amp;O trade or equity sale lot, with a SUBTOTAL row that follows filters.</span></div><div><b>Contract / Security Totals</b><span>Each printed total with Diff columns against the trades (0 = ties).</span></div><div><b>Equity extras</b><span>Sale &amp; Income Txns, Dividend Income and Bonus Stripping when present.</span></div><div><b>Tax Computation</b><span>Computation of taxable income as printed.</span></div><div><b>Tax Payments</b><span>Every challan line with the PDF grand-total.</span></div></div></details>
@@ -126,7 +151,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
   <div class="ph"><div><h1>Deloitte tax advices to Excel</h1><p>Deloitte Haskins &amp; Sells tax advice letters with their annexures. Advices with or without sale transactions are both handled.</p></div></div>
   <p class="sum"><b data-k="all">0</b> added · <b data-k="ok">0</b> all checks OK · <b data-k="ck">0</b> to review · <b data-k="lines">0</b> Annexure 1 trades<span data-k="allS" hidden></span><span data-k="linesS" hidden></span></p>
   <div class="drop" data-r="drop" role="button" tabindex="0" aria-label="Add Deloitte certificate PDFs">
-    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#dbe4ff"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#1d3b9e" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#9DB6D4" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#2f5bea"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#f3dcd5"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#8c4a52" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#dcb7ad" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#b76e79"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
     <div><h2>Drop Deloitte certificate PDFs here</h2><p>The TAL_… PDFs, one or many, or a whole folder. Each advice becomes one Excel file.</p></div>
     <div class="btns"><button class="btn" data-r="bFiles" type="button">Choose PDFs</button><button class="btn alt" data-r="bDir" type="button">Choose folder</button></div>
   </div>
@@ -136,7 +161,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
     <div class="seg" role="group" aria-label="Filter">
       <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ck" aria-pressed="false">To review</button><button type="button" data-f="ok" aria-pressed="false">All OK</button><button type="button" data-f="er" aria-pressed="false">Not read</button>
     </div>
-    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#5C6A80" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#5C6A80" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, file or reference" aria-label="Search certificates"></label>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#8a6f74" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#8a6f74" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, file or reference" aria-label="Search certificates"></label>
   </div>
   <div class="list" data-r="list"><div class="empty"><b>No certificates yet</b>Each PDF you add is read in turn, tied back to its printed totals, and turned into one Excel file.</div></div>
   <details class="info"><summary>What each Excel holds</summary><div class="g"><div><b>Summary</b><span>Letter details, tax advice table as printed, trade reconciliation and checks.</span></div><div><b>Transactions</b><span>Every Annexure 1 trade: sell, buy, grandfathering, ST/LT gain or loss, TDS, remarks.</span></div><div><b>Security Totals</b><span>Each security total with Diff columns against its trades.</span></div><div><b>CG Position</b><span>Cumulative position of capital gain as printed.</span></div><div><b>Income annexures</b><span>Dividend, exempt dividend and interest statements with cumulative lines.</span></div><div><b>Tax annexures</b><span>Annexure 8 tax computation, loss set-off, advance tax challans, latest sales.</span></div></div></details>
@@ -152,7 +177,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
   <div class="ph"><div><h1>Kotak bank statements to Excel</h1><p>Kotak Mahindra Bank custody account statements. A PDF can hold one account or many; every account is tied back to its printed Statement Summary and running balance.</p></div></div>
   <p class="sum"><b data-k="all">0</b> added · <b data-k="ok">0</b> all checks OK · <b data-k="ck">0</b> to review · <b data-k="lines">0</b> transactions<span data-k="allS" hidden></span><span data-k="linesS" hidden></span></p>
   <div class="drop" data-r="drop" role="button" tabindex="0" aria-label="Add Kotak bank statement PDFs">
-    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#dbe4ff"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#1d3b9e" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#9DB6D4" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#2f5bea"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#f3dcd5"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#8c4a52" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#dcb7ad" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#b76e79"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
     <div><h2>Drop Kotak bank statement PDFs here</h2><p>One or many PDFs, or a whole folder. Each PDF becomes one Excel file, with one sheet per account.</p></div>
     <div class="btns"><button class="btn" data-r="bFiles" type="button">Choose PDFs</button><button class="btn alt" data-r="bDir" type="button">Choose folder</button></div>
   </div>
@@ -162,7 +187,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
     <div class="seg" role="group" aria-label="Filter">
       <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ck" aria-pressed="false">To review</button><button type="button" data-f="ok" aria-pressed="false">All OK</button><button type="button" data-f="er" aria-pressed="false">Not read</button>
     </div>
-    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#5C6A80" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#5C6A80" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, account no or file" aria-label="Search statements"></label>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#8a6f74" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#8a6f74" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search fund, account no or file" aria-label="Search statements"></label>
   </div>
   <div class="list" data-r="list"><div class="empty"><b>No statements yet</b>Each PDF you add is read in turn, tied back to its Statement Summary, and turned into one Excel file.</div></div>
   <details class="info"><summary>What each Excel holds</summary><div class="g"><div><b>Summary</b><span>Every account in the PDF with its printed opening, deposits, withdrawals and closing; tie-out tables and the checks list.</span></div><div><b>One sheet per account</b><span>Date, narration, Chq/Ref No, withdrawal (Dr), deposit (Cr) and balance, with a balance-check column (0 = ties) and filter-aware totals.</span></div><div><b>Read from the narration</b><span>Type (dividend, clearing settlement, ASBA, tax payment, remittance…), ISIN, record date and quantity, so you can filter straight away.</span></div><div><b>All Transactions</b><span>When a PDF holds several accounts, every row in one sheet with the account name and number.</span></div><div><b>Batch register</b><span>One row per account and period across the batch, and whether each opening balance ties to the previous period&#39;s closing.</span></div></div></details>
@@ -173,13 +198,67 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
     <button class="btn alt" data-r="bClr" type="button">Clear</button>
   </div>
 </section>
+<section id="bofa" role="tabpanel" aria-labelledby="tab-bf" hidden>
+  <div class="ph"><div><h1>BofA CF statement to Excel</h1><p>BofA Securities India consolidated derivatives statements (sections A to J). Every section is tied back to the statement&#39;s own totals and to the net payable / receivable.</p></div></div>
+  <p class="sum"><b data-k="all">0</b> added · <b data-k="ok">0</b> all checks OK · <b data-k="ck">0</b> to review · <b data-k="lines">0</b> trade and position rows<span data-k="allS" hidden></span><span data-k="linesS" hidden></span></p>
+  <div class="drop" data-r="drop" role="button" tabindex="0" aria-label="Add BofA CF statement PDFs">
+    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#f3dcd5"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#8c4a52" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#dcb7ad" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#b76e79"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+    <div><h2>Drop BofA CF statement PDFs here</h2><p>One or many daily statements, or a whole folder. Each PDF becomes one Excel file.</p></div>
+    <div class="btns"><button class="btn" data-r="bFiles" type="button">Choose PDFs</button><button class="btn alt" data-r="bDir" type="button">Choose folder</button></div>
+  </div>
+  <input type="file" data-r="pick" accept="application/pdf,.pdf" multiple hidden>
+  <input type="file" data-r="pickDir" webkitdirectory directory multiple hidden>
+  <div class="bar0" data-r="tools" hidden>
+    <div class="seg" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ck" aria-pressed="false">To review</button><button type="button" data-f="ok" aria-pressed="false">All OK</button><button type="button" data-f="er" aria-pressed="false">Not read</button>
+    </div>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#8a6f74" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#8a6f74" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search client, code, date or file" aria-label="Search"></label>
+  </div>
+  <div class="list" data-r="list"><div class="empty"><b>No statements yet</b>Each PDF you add is read in turn, tied back to its printed totals, and turned into one Excel file.</div></div>
+  <details class="info"><summary>What each Excel holds</summary><div class="g"><div><b>Summary</b><span>Client, code, statement date, row counts and the checks list.</span></div><div><b>A Trades Done / B Trades Cleared</b><span>Every trade with contracts, multiplier, quantity, rate, amount, brokerage, STT or clearing charges, and the clearing / trading member.</span></div><div><b>C Futures Positions</b><span>Open, day, closing, settlement price, MTM and gain / loss, with a check column that recomputes G = F − (A + B + C×E).</span></div><div><b>D Options Positions</b><span>Open, long, short, exercised, assigned, closing, underlying price and ITM / OTM.</span></div><div><b>Collateral, margin, payable · J securities</b><span>Sections E, F and G as printed, and the government securities held as collateral. The batch register gives one row per statement date.</span></div></div></details>
+  <div class="dock" data-r="dock" hidden>
+    <span class="msg" data-r="msg" aria-live="polite"></span>
+    <button class="btn" data-r="bZip" type="button">Download all (ZIP)</button>
+    <button class="btn alt" data-r="bReg" type="button">Batch register</button>
+    <button class="btn alt" data-r="bClr" type="button">Clear</button>
+  </div>
+</section>
+<section id="citi" role="tabpanel" aria-labelledby="tab-ct" hidden>
+  <div class="ph"><div><h1>Citi bank statement (TXT) to Excel</h1><p>Citibank GCIB bank statements saved as .txt. The full particulars of each transaction stay in one column, exactly as in the statement, and every printed balance is checked.</p></div></div>
+  <p class="sum"><b data-k="all">0</b> added · <b data-k="ok">0</b> all checks OK · <b data-k="ck">0</b> to review · <b data-k="lines">0</b> transactions<span data-k="allS" hidden></span><span data-k="linesS" hidden></span></p>
+  <div class="drop" data-r="drop" role="button" tabindex="0" aria-label="Add Citi bank statement text files">
+    <svg width="64" height="64" viewBox="0 0 80 80" aria-hidden="true"><rect x="10" y="20" width="46" height="56" rx="5" fill="#f3dcd5"/><rect x="18" y="8" width="46" height="58" rx="5" fill="#fff" stroke="#8c4a52" stroke-width="2.2"/><path d="M26 22h30M26 30h30M26 38h22M26 46h26" stroke="#dcb7ad" stroke-width="3" stroke-linecap="round"/><circle cx="60" cy="60" r="15" fill="#b76e79"/><path d="M60 52v16M52 60h16" stroke="#fff" stroke-width="3.2" stroke-linecap="round"/></svg>
+    <div><h2>Drop Citi .txt statements here</h2><p>One or many .txt files, or a whole folder. Each file becomes one Excel file.</p></div>
+    <div class="btns"><button class="btn" data-r="bFiles" type="button">Choose .txt files</button><button class="btn alt" data-r="bDir" type="button">Choose folder</button></div>
+  </div>
+  <input type="file" data-r="pick" accept=".txt,text/plain" multiple hidden>
+  <input type="file" data-r="pickDir" webkitdirectory directory multiple hidden>
+  <div class="bar0" data-r="tools" hidden>
+    <div class="seg" role="group" aria-label="Filter">
+      <button type="button" data-f="all" aria-pressed="true">All</button><button type="button" data-f="ck" aria-pressed="false">To review</button><button type="button" data-f="ok" aria-pressed="false">All OK</button><button type="button" data-f="er" aria-pressed="false">Not read</button>
+    </div>
+    <label class="search"><svg width="15" height="15" viewBox="0 0 16 16" aria-hidden="true"><circle cx="7" cy="7" r="5" stroke="#8a6f74" stroke-width="1.8" fill="none"/><path d="M11 11l4 4" stroke="#8a6f74" stroke-width="1.8"/></svg><input type="search" data-r="q" placeholder="Search account, file or period" aria-label="Search"></label>
+  </div>
+  <div class="list" data-r="list"><div class="empty"><b>No statements yet</b>Each .txt file you add is read in turn, checked against its printed balances, and turned into one Excel file.</div></div>
+  <details class="info"><summary>What each Excel holds</summary><div class="g"><div><b>Bank Statement</b><span>Date, particulars (all description lines in one cell), debit, credit, balance as printed and TRN reference.</span></div><div><b>Running balance</b><span>Opening + credits − debits on every row, with a check against each printed &quot;BALANCE AS ON&quot; figure.</span></div><div><b>Summary</b><span>Header lines as printed, account number, period, totals and the checks list.</span></div><div><b>Batch register</b><span>One row per file with totals and opening / closing balances.</span></div></div></details>
+  <div class="dock" data-r="dock" hidden>
+    <span class="msg" data-r="msg" aria-live="polite"></span>
+    <button class="btn" data-r="bZip" type="button">Download all (ZIP)</button>
+    <button class="btn alt" data-r="bReg" type="button">Batch register</button>
+    <button class="btn alt" data-r="bClr" type="button">Clear</button>
+  </div>
+</section>
+<section id="bonus" role="tabpanel" aria-labelledby="tab-bs" hidden>
+  <iframe id="bonusFrame" title="GMK Bonus Stripping" style="width:100%;height:calc(100vh - 60px);min-height:620px;border:1px solid var(--line);border-radius:16px;background:#fff;box-shadow:var(--sh)"></iframe>
+</section>
+
 
 </main>
 </div>
 
 <style>
 .bar0{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:22px 0 12px}
-.seg{display:inline-flex;background:#e9edf4;border-radius:10px;padding:3px;gap:2px}
+.seg{display:inline-flex;background:#f1e4df;border-radius:10px;padding:3px;gap:2px}
 .seg button{border:0;background:transparent;border-radius:8px;padding:6px 12px;min-height:34px;color:var(--mut);font-weight:600;font-size:13px}
 .seg button[aria-pressed=true]{background:#fff;color:var(--ink);box-shadow:var(--sh)}
 .search{flex:1;min-width:180px;max-width:340px;position:relative}
@@ -195,17 +274,17 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
 .ttl{font-weight:700;font-size:14.5px;line-height:1.3;overflow-wrap:anywhere}
 .sub{color:var(--mut);font-size:12.5px;overflow-wrap:anywhere}
 .meta b{display:block;font-weight:600;font-size:13.5px}
-.tag{display:inline-block;background:var(--sky);color:#1d3b9e;border-radius:6px;padding:1px 7px;font-size:11.5px;font-weight:700;margin-right:6px}
+.tag{display:inline-block;background:var(--sky);color:#8c4a52;border-radius:6px;padding:1px 7px;font-size:11.5px;font-weight:700;margin-right:6px}
 .chip{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:3px 11px;font-size:12.5px;font-weight:700;white-space:nowrap}
 .chip::before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor}
-.chip.ok{background:var(--ok);color:var(--okt)}.chip.ck{background:var(--ck);color:var(--ckt)}.chip.er{background:var(--er);color:var(--ert)}.chip.wt{background:#f1f4f9;color:var(--mut)}
+.chip.ok{background:var(--ok);color:var(--okt)}.chip.ck{background:var(--ck);color:var(--ckt)}.chip.er{background:var(--er);color:var(--ert)}.chip.wt{background:#f7eeeb;color:var(--mut)}
 .acts{display:flex;gap:6px;justify-content:flex-end}
 .sb{border:1px solid var(--line);background:#fff;color:var(--navy);border-radius:9px;padding:6px 12px;min-height:36px;font-size:13px;font-weight:600;white-space:nowrap}
 .sb:hover{background:var(--sky)}
 .sb.pri{background:var(--grad);border-color:transparent;color:#fff}.sb.pri:hover{filter:brightness(1.08)}
 .sb.x{color:var(--mut);padding:6px 10px}
-.prog{height:6px;background:var(--sky);border-radius:4px;overflow:hidden;margin-top:6px}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#5FA3DC);transition:width .2s}
-.det{border-top:1px solid var(--line);background:#F9FBFE;padding:16px 20px 18px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px}
+.prog{height:6px;background:var(--sky);border-radius:4px;overflow:hidden;margin-top:6px}.prog i{display:block;height:100%;background:linear-gradient(90deg,var(--blue),#c98b7f);transition:width .2s}
+.det{border-top:1px solid var(--line);background:#FFFAF8;padding:16px 20px 18px;display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:24px}
 .det h3{font-size:15px;margin-bottom:8px}
 .cks{list-style:none;margin:0;padding:0;display:grid;gap:2px}
 .cks li{display:grid;grid-template-columns:22px minmax(0,1fr);gap:10px;padding:7px 0;border-bottom:1px solid var(--line);font-size:13.5px}
@@ -218,7 +297,7 @@ main{padding:26px clamp(16px,3vw,40px) 120px;max-width:1240px;width:100%}
 .empty{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:34px 20px;text-align:center;color:var(--mut)}
 .empty b{display:block;color:var(--ink);font-size:18px;margin-bottom:4px}
 @media(max-width:900px){.row{grid-template-columns:46px minmax(0,1fr) auto}.row .meta,.row .cont{grid-column:2/-1}.row .acts{grid-column:1/-1;justify-content:flex-start}.det{grid-template-columns:1fr}}
-.dock{position:fixed;left:248px;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:12px clamp(16px,3vw,40px);display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:5;box-shadow:0 -6px 18px rgba(15,37,71,.06)}
+.dock{position:fixed;left:248px;right:0;bottom:0;background:rgba(255,255,255,.96);backdrop-filter:blur(6px);border-top:1px solid var(--line);padding:12px clamp(16px,3vw,40px);display:flex;gap:10px;align-items:center;flex-wrap:wrap;z-index:5;box-shadow:0 -6px 18px rgba(60,30,35,.06)}
 .dock .msg{flex:1;min-width:200px;color:var(--mut);font-size:13.5px}
 @media(max-width:860px){.dock{left:0}}
 @media(max-width:700px){.drop.compact{grid-template-columns:auto minmax(0,1fr);text-align:left}.drop.compact svg{margin:0}.drop.compact .btns{grid-column:1/-1;justify-content:flex-start}.dock .msg{display:none}.dock{gap:6px;padding:10px 12px}.dock .btn{flex:1 1 auto;padding:8px 10px;font-size:13px;min-height:40px}}
@@ -2150,6 +2229,561 @@ const api = {parse, buildWorkbook, buildRegister, outName, TYPE_NAMES, describe}
 if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.GMKKB = api;
 })(typeof window !== 'undefined' ? window : globalThis);
 </script>
+<script>/* GMK Document Studio — BofA Securities India "Consolidated Derivatives Statement" (CF statement) reader + Excel writer (needs GMKEY helpers) */
+(function (root) {
+'use strict';
+const EY = root.GMKEY || (typeof require !== 'undefined' ? require('./ey-core.js') : null);
+const {clean, fmtN, r2, sum} = EY._h;
+const {NAVY, LIGHT, GREEN, AMBER, F_AMT, F_DATE, BOX, font, fill, colL, setW, header, note, put} = EY._x;
+const F_INT = '#,##0;\\-#,##0;0';
+const F_RATE = '#,##0.0000;\\-#,##0.0000;0.0000';
+const F_SGN = '#,##0.00;\\-#,##0.00;0.00';
+
+const RX_EXP = /^\d{2}[A-Z]{3}\d{4}$/;
+const RX_NUM = /^-?(?:\d{1,3}(?:,\d{3})+|\d+)?(?:\.\d+)?$/;
+const isNum = s => RX_NUM.test(s) && /\d/.test(s);
+const num = s => (s == null || s === '' ? null : parseFloat(String(s).replace(/,/g, '')));
+const MON = {JAN: 0, FEB: 1, MAR: 2, APR: 3, MAY: 4, JUN: 5, JUL: 6, AUG: 7, SEP: 8, OCT: 9, NOV: 10, DEC: 11};
+const expDate = s => { const m = String(s || '').match(/^(\d{2})([A-Z]{3})(\d{4})$/); return m && MON[m[2]] != null ? new Date(Date.UTC(+m[3], MON[m[2]], +m[1])) : null; };
+const MONTHS = ['january', 'february', 'march', 'april', 'may', 'june', 'july', 'august', 'september', 'october', 'november', 'december'];
+const longDate = s => { const m = String(s || '').match(/([A-Za-z]+)\s+(\d{1,2}),\s*(\d{4})/); if (!m) return null; const i = MONTHS.indexOf(m[1].toLowerCase()); return i < 0 ? null : new Date(Date.UTC(+m[3], i, +m[2])); };
+const ymd = d => d ? d.getUTCFullYear() + '-' + String(d.getUTCMonth() + 1).padStart(2, '0') + '-' + String(d.getUTCDate()).padStart(2, '0') : '';
+const near = (a, b, t) => a != null && b != null && Math.abs(a - b) <= (t == null ? 0.005 : t);
+
+const TYPE_NAMES = {A: '(A) Trades done', B: '(B) Trades cleared', C: '(C) Futures positions', D: '(D) Options positions', E: '(E) Collateral', F: '(F) Margin', G: '(G) Net payable / receivable', J: '(J) Govt securities', notes: 'Notes', other: 'Not recognised'};
+
+/* column layouts (numbers are right-aligned: matched by right edge; text by left edge range) */
+const LAY = {
+  A: {numFrom: 345, text: [['status', 0, 45], ['countNo', 45, 100], ['scrip', 100, 276], ['expiry', 276, 325], ['cpf', 325, 362], ['bs', 395, 432]],
+      nums: [['strike', 396], ['cont', 459], ['mult', 495], ['qty', 543.7], ['rate', 594], ['amt', 666], ['brok', 729], ['stt', 774]]},
+  B: {numFrom: 355, text: [['status', 0, 60], ['scrip', 60, 280], ['expiry', 280, 330], ['cpf', 330, 372], ['bs', 405, 440]],
+      nums: [['strike', 405], ['cont', 468], ['mult', 522], ['qty', 567], ['rate', 621], ['amt', 702], ['clg', 783]]},
+  C: {numFrom: 235, text: [['scrip', 0, 190], ['expiry', 190, 235], ['rev', 480, 515]],
+      nums: [['prev', 272.2], ['openQty', 316.5], ['openVal', 378], ['netQty', 414], ['netVal', 466.5], ['revQty', 503], ['closing', 558], ['sett', 603], ['mtm', 675], ['gain', 731.2], ['brok', 783]]},
+  D: {numFrom: 236, text: [['scrip', 0, 165], ['expiry', 165, 212], ['cp', 212, 236], ['status', 622, 665]],
+      nums: [['strike', 270], ['open', 315], ['long', 369], ['short', 423], ['exercised', 475], ['assigned', 520], ['closing', 576], ['under', 621], ['exerVal', 727], ['brok', 783]]},
+  EFG: {nums: [['nse', 297], ['bse', 414], ['total', 549]]},
+  J: {text: [['name', 0, 225], ['isin', 225, 290], ['maturity', 290, 362]], nums: [['qty', 432], ['value', 549]]}
+};
+
+function toLines(items, tol) {
+  const its = items.map(i => ({s: clean(i.s), x: i.x, y: i.y, r: i.x + (i.w || 0)})).filter(i => i.s).sort((a, b) => (b.y - a.y) || (a.x - b.x));
+  const L = [];
+  for (const it of its) { const l = L[L.length - 1]; if (l && Math.abs(l.y - it.y) <= (tol || 2.5)) l.its.push(it); else L.push({y: it.y, its: [it]}); }
+  L.forEach(l => { l.its.sort((a, b) => a.x - b.x); l.text = l.its.map(i => i.s).join(' '); });
+  return L;
+}
+function nearestCol(nums, r) { let best = null, d = 1e9; for (const [k, a] of nums) { const dd = Math.abs(a - r); if (dd < d) { d = dd; best = k; } } return d <= 14 ? best : null; }
+function cells(line, lay, R, pg, sec) {
+  const o = {};
+  for (const it of line.its) {
+    if (lay.numFrom != null && it.x >= lay.numFrom && isNum(it.s)) {
+      const k = nearestCol(lay.nums, it.r);
+      if (!k) { warn(R, pg, sec + ': number in no column', it.s + ' — ' + line.text); continue; }
+      if (o[k] != null) { warn(R, pg, sec + ': two numbers in one column (' + k + ')', line.text); continue; }
+      o[k] = num(it.s); continue;
+    }
+    const t = lay.text.find(([, a, b]) => it.x >= a && it.x < b);
+    if (!t) { if (lay.numFrom == null && isNum(it.s)) { const k = nearestCol(lay.nums, it.r); if (k) { o[k] = num(it.s); continue; } } warn(R, pg, sec + ': text in no column', it.s + ' — ' + line.text); continue; }
+    o[t[0]] = o[t[0]] ? o[t[0]] + ' ' + it.s : it.s;
+  }
+  return o;
+}
+const warn = (R, p, m, t) => R.warnings.push({page: p, msg: m, text: t ? String(t).slice(0, 200) : ''});
+
+function parse(pages, fileName) {
+  const R = {issuer: 'BofA', fileName, pages: pages.length, pageTypes: [], warnings: [], checks: [], info: {clientName: ''},
+    A: [], B: [], C: [], D: [], E: [], F: [], G: [], J: [], totals: {C: [], D: [], J: null}};
+  let lastRow = null, lastSec = null, member = '', exch = '', eSub = '';
+  for (const pg of pages) {
+    const L = toLines(pg.items);
+    const title = L.find(l => l.its[0].x < 30 && /^\(([A-J])\)$/.test(l.its[0].s));
+    if (pg.num === 1 || !R.info.client) readHead(R, L);
+    if (!title) { R.pageTypes.push(L.some(l => /^Notes:?$/i.test(l.text) || /^1\.\s*ITM/.test(l.text)) ? 'notes' : 'other'); continue; }
+    const sec = title.its[0].s[1]; R.pageTypes.push(sec);
+    if (sec !== lastSec) { lastRow = null; member = ''; exch = ''; eSub = ''; }
+    lastSec = sec;
+    const body = L.filter(l => l.y < title.y - 1 && !/^Compliance Officer|^SEBI Registration no/i.test(l.text));
+    if ('ABCD'.includes(sec)) {
+      let started = false;
+      for (const l of body) {
+        const t = l.text;
+        const ex = t.match(/^Exchange:\s*(\S+)\s+(?:Clearing|Trading) Member:\s*(.+)$/i);
+        if (ex) { exch = ex[1]; member = clean(ex[2]); started = true; lastRow = null; continue; }
+        if (/^Exchange\s+NSE$|^Exchange\s+BSE$/i.test(t)) { exch = t.split(/\s+/)[1]; started = true; continue; }
+        if (/^(Exchange wise Total|Total for the day)/i.test(t)) {
+          const nums = l.its.filter(i => isNum(i.s)).map(i => num(i.s));
+          R.totals[sec].push({label: clean(t.replace(/[\d,.\-\s]+$/, '').replace(/\s*\(\s*/, ' (').replace(/\s*\)\s*/, ')')), nums}); lastRow = null; started = true; continue;
+        }
+        const hasExp = l.its.some(i => RX_EXP.test(i.s) && i.x > 150 && i.x < 300);
+        if (hasExp) {
+          const o = cells(l, LAY[sec], R, pg.num, '(' + sec + ')');
+          o.page = pg.num; o.exchange = exch; o.member = member;
+          R[sec].push(o); lastRow = o; started = true; continue;
+        }
+        if (!started) { if (/\d+\.\d{2}/.test(t) && !/\(INR\)/.test(t)) warn(R, pg.num, '(' + sec + '): line before the table could not be placed', t); continue; }
+        const nameOnly = l.its.every(i => i.x < (LAY[sec].text.find(c => c[0] === 'scrip') || [0, 0, 200])[2] && !isNum(i.s));
+        if (lastRow && nameOnly && lastRow.y0 == null) { lastRow.scrip = clean((lastRow.scrip || '') + ' ' + t); continue; }
+        if (lastRow && nameOnly) { lastRow.scrip = clean((lastRow.scrip || '') + ' ' + t); continue; }
+        warn(R, pg.num, '(' + sec + '): line could not be placed', t);
+      }
+    } else if ('EFG'.includes(sec)) {
+      for (const l of body) {
+        const lab = clean(l.its.filter(i => i.x < 235 && !isNum(i.s)).map(i => i.s).join(' '));
+        const nums = l.its.filter(i => i.x >= 235 && isNum(i.s));
+        const rest = l.its.filter(i => i.x >= 235 && !isNum(i.s));
+        if (!nums.length) {
+          if (/^(Cash Collateral|Non-Cash Collateral|Particulars)$/i.test(lab)) { eSub = lab; continue; }
+          if (rest.length || /^\(INR\)/.test(l.text) || !lab) continue;
+          R[sec].push({sub: eSub, label: lab, nse: null, bse: null, total: null, page: pg.num}); continue;
+        }
+        const o = {sub: eSub, label: lab, page: pg.num};
+        for (const it of nums) { const k = nearestCol(LAY.EFG.nums, it.x + (it.r - it.x)); if (!k) warn(R, pg.num, '(' + sec + '): number in no column', it.s + ' — ' + l.text); else o[k] = num(it.s); }
+        if (!lab) { warn(R, pg.num, '(' + sec + '): figures without a label', l.text); continue; }
+        if (/^Total Collateral Available$/i.test(lab)) o.sub = '';
+        R[sec].push(o);
+      }
+    } else if (sec === 'J') {
+      for (const l of body) {
+        if (/^Total Value of Government Securities/i.test(l.text)) { const n = l.its.filter(i => isNum(i.s)).map(i => num(i.s)); R.totals.J = n.length ? n[n.length - 1] : null; continue; }
+        if (!l.its.some(i => /^IN[A-Z0-9]{10}$/.test(i.s))) continue;
+        const o = cells(l, LAY.J, R, pg.num, '(J)'); o.page = pg.num; R.J.push(o);
+      }
+    }
+  }
+  for (const s of 'ABCD') R[s].forEach(o => { o.expiryDate = expDate(o.expiry); o.scrip = clean(o.scrip || ''); });
+  R.info.clientName = R.info.client || fileName;
+  R.checks = buildChecks(R);
+  return R;
+}
+
+function readHead(R, L) {
+  const right = (re, maxDx) => { for (const l of L) { const i = l.its.findIndex(x => re.test(x.s)); if (i >= 0) { const nx = l.its.slice(i + 1).filter(x => x.s !== ':'); if (nx.length && (!maxDx || nx[0].x - l.its[i].x < maxDx)) return {l, v: nx[0].s}; } } return null; };
+  const col = (re) => { // label in col x≈11, value at x≈83 on the same line
+    for (const l of L) { const a = l.its.find(x => re.test(x.s) && x.x < 60); if (a) { const v = l.its.find(x => x.x > 70 && x.x < 380); if (v) return v.s; } } return '';
+  };
+  const I = R.info;
+  if (!I.client) I.client = col(/^Client Name$/);
+  if (!I.clientCode) I.clientCode = col(/^Client Code$/);
+  if (!I.address) I.address = col(/^Address$/);
+  if (!I.sebi) { const x = right(/^SEBI Regn No\.?$/, 120); if (x) I.sebi = x.v; }
+  if (!I.dateText) { const x = right(/^Date:$/); if (x) { I.dateText = x.v; I.date = longDate(x.v); } }
+  if (!I.broker) { const b = L.find(l => /BofA Securities India Limited/.test(l.text) && /formerly/i.test(l.text)); if (b) I.broker = clean(b.text); }
+}
+
+/* ---------------- checks ---------------- */
+function buildChecks(R) {
+  const C = [], add = (name, ok, detail) => C.push({name, status: ok === null ? 'INFO' : ok ? 'OK' : 'CHECK', detail});
+  const has = s => R.pageTypes.includes(s);
+  add('Statement recognised', !!(R.info.client && R.info.date), (R.info.client || '?') + ' · client code ' + (R.info.clientCode || '?') + ' · ' + (R.info.dateText || 'date not found'));
+  add('Sections found', ['A', 'B', 'C', 'E', 'F', 'G'].every(has), 'Found ' + 'ABCDEFGJ'.split('').filter(has).map(s => '(' + s + ')').join(' ') + '; missing ' + ('ABCDEFGJ'.split('').filter(s => !has(s)).map(s => '(' + s + ')').join(' ') || 'none'));
+  const amtOk = (o) => o.qty != null && o.rate != null && o.amt != null && Math.abs(o.qty * o.rate - o.amt) <= Math.max(0.6, Math.abs(o.qty) * 0.0001);
+  for (const s of ['A', 'B']) {
+    const rows = R[s]; if (!rows.length) { add('(' + s + ') rows', null, 'No rows'); continue; }
+    const badQ = rows.filter(o => o.cont != null && o.mult != null && o.qty !== o.cont * o.mult), badA = rows.filter(o => !amtOk(o));
+    add('(' + s + ') quantity = contracts × multiplier', !badQ.length, badQ.length ? badQ.length + ' row(s) differ, first ' + badQ[0].scrip + ' p' + badQ[0].page : rows.length + ' rows');
+    add('(' + s + ') amount = quantity × rate', !badA.length, badA.length ? badA.length + ' row(s) differ beyond rounding, first ' + badA[0].scrip + ' p' + badA[0].page : rows.length + ' rows tie (rate printed to 4 decimals)');
+    const bsBad = rows.filter(o => !/^(Buy|Sell)$/.test(o.bs || '') || !/^(Fut|Call|Put)$/.test(o.cpf || ''));
+    if (bsBad.length) add('(' + s + ') Buy/Sell and Fut/Call/Put read', false, bsBad.length + ' row(s) missing one, first p' + bsBad[0].page);
+  }
+  if (R.A.length && R.B.length) {
+    const key = o => [o.scrip, o.expiry, o.cpf, o.strike || 0, o.bs, o.qty, r2(o.amt)].join('|');
+    const pool = new Map(); R.B.filter(o => /BofA/i.test(o.member)).forEach(o => pool.set(key(o), (pool.get(key(o)) || 0) + 1));
+    let miss = 0; for (const o of R.A) { const k = key(o), n = pool.get(k) || 0; if (n) pool.set(k, n - 1); else miss++; }
+    add('Every (A) trade is in (B) under BofA as trading member', miss === 0, miss ? miss + ' of ' + R.A.length + ' (A) trades not found in (B)' : R.A.length + ' of ' + R.A.length + ' matched');
+  }
+  if (R.C.length) {
+    const bad = [];
+    for (const o of R.C) {
+      const oq = o.openQty || 0, nq = o.netQty || 0, rq = o.revQty || 0;
+      const qOk = (o.closing || 0) === oq + nq - rq;
+      const mOk = near(o.mtm, (o.closing || 0) * (o.sett || 0), 0.06);
+      const gOk = near(o.gain, (o.mtm || 0) - ((o.openVal || 0) + (o.netVal || 0) + rq * (o.sett || 0)), 0.06);
+      o.gainCalc = r2((o.mtm || 0) - ((o.openVal || 0) + (o.netVal || 0) + rq * (o.sett || 0)));
+      if (!(qOk && mOk && gOk)) bad.push(o.scrip + ' ' + o.expiry + ' p' + o.page + (qOk ? '' : ' [qty]') + (mOk ? '' : ' [MTM]') + (gOk ? '' : ' [gain]'));
+    }
+    add('(C) every row: closing = open + net; MTM = closing × sett. price; gain = F − (A + B + C×E)', !bad.length, bad.length ? bad.length + ' row(s): ' + bad.slice(0, 3).join('; ') : R.C.length + ' rows tie');
+    const T = R.totals.C.find(t => /Total for the day/i.test(t.label)) || R.totals.C[0];
+    if (T) {
+      const sm = r2(sum(R.C, o => o.mtm)), sg = r2(sum(R.C, o => o.gain));
+      add('(C) totals = printed "Total for the day"', near(sm, T.nums[0], 0.05) && near(sg, T.nums[1], 0.05), 'MTM value ' + fmtN(sm) + ' vs ' + fmtN(T.nums[0]) + '; gain/loss ' + fmtN(sg) + ' vs ' + fmtN(T.nums[1]));
+    } else add('(C) totals = printed "Total for the day"', false, 'Total line not found');
+  }
+  if (R.D.length) {
+    const bad = R.D.filter(o => (o.closing || 0) !== (o.open || 0) + (o.long || 0) - (o.short || 0) - (o.exercised || 0) - (o.assigned || 0));
+    add('(D) every row: closing = open + long − short − exercised − assigned', !bad.length, bad.length ? bad.length + ' row(s), first ' + bad[0].scrip + ' ' + bad[0].strike + ' ' + bad[0].cp + ' p' + bad[0].page : R.D.length + ' rows tie');
+  }
+  const g = (arr, sub, re) => arr.find(x => (sub == null || x.sub === sub) && re.test(x.label));
+  if (R.E.length) {
+    const rowsOk = R.E.filter(x => x.total != null).every(x => near((x.nse || 0) + (x.bse || 0), x.total, 0.02));
+    const c = re => (g(R.E, 'Cash Collateral', re) || {}).total, n = re => (g(R.E, 'Non-Cash Collateral', re) || {}).total;
+    const cashOk = near((c(/^Opening/) || 0) + (c(/^Transfer In/) || 0) + (c(/^Withdrawal/) || 0), c(/^Closing/), 0.02);
+    const ncOk = near((n(/^Opening/) || 0) + (n(/^Transfer In/) || 0) + (n(/^Withdrawal/) || 0) + (n(/valuation/i) || 0), n(/^Closing/), 0.02);
+    const tot = (g(R.E, null, /^Total Collateral Available/) || {}).total;
+    add('(E) collateral roll-forward', rowsOk && cashOk && ncOk && near((c(/^Closing/) || 0) + (n(/^Closing/) || 0), tot, 0.02),
+      'Cash closing ' + fmtN(c(/^Closing/)) + ' + non-cash closing ' + fmtN(n(/^Closing/)) + ' = total ' + fmtN(tot) + (rowsOk ? '' : '; a row\'s NSE + BSE ≠ Total'));
+  }
+  for (const s of ['F', 'G']) {
+    const bad = R[s].filter(x => x.total != null && (x.nse != null || x.bse != null) && !near((x.nse || 0) + (x.bse || 0), x.total, 0.02));
+    if (R[s].length) add('(' + s + ') every line: NSE + BSE = Total', !bad.length, bad.length ? bad.length + ' line(s) differ, first "' + bad[0].label + '": ' + fmtN(bad[0].nse) + ' + ' + fmtN(bad[0].bse) + ' vs ' + fmtN(bad[0].total) : R[s].filter(x => x.total != null).length + ' lines tie');
+  }
+  if (R.F.length) {
+    const comp = R.F.filter(x => x.total != null && !/^(Total Margin|Collateral Excess|Margin Call|Collateral Available)/i.test(x.label));
+    const tm = (g(R.F, null, /^Total Margin/) || {}).total, ex = (g(R.F, null, /^Collateral Excess/) || {}).total;
+    const tc = (g(R.E, null, /^Total Collateral Available/) || {}).total;
+    add('(F) total margin = sum of margin lines; excess = collateral − margin', near(r2(sum(comp, x => x.total)), tm, 0.02) && (tc == null || near(r2(tc - tm), ex, 0.05)),
+      'Lines ' + fmtN(r2(sum(comp, x => x.total))) + ' vs total margin ' + fmtN(tm) + (tc != null ? '; collateral ' + fmtN(tc) + ' − margin = ' + fmtN(r2(tc - tm)) + ' vs excess ' + fmtN(ex) + ' (±0.05 rounding)' : ''));
+  }
+  if (R.G.length) {
+    const mv = R.G.filter(x => x.total != null && !/\(P\)|Physical|Excess/i.test(x.label));
+    const ex = (g(R.G, null, /^Excess/) || {}).total;
+    add('(G) movements add up to Excess / (Deficit)', near(r2(sum(mv, x => x.total)), ex, 0.02), 'Sum of lines ' + fmtN(r2(sum(mv, x => x.total))) + ' vs Excess / (Deficit) ' + fmtN(ex));
+    const mtm = (g(R.G, null, /Futures positions status MTM/) || {}).total, T = R.totals.C.find(t => /Total for the day/i.test(t.label));
+    if (T) add('(G) MTM = (C) total gain / loss', near(mtm, T.nums[1], 0.02), fmtN(mtm) + ' vs ' + fmtN(T.nums[1]));
+    const prem = (g(R.G, null, /Premium/) || {}).total;
+    if (prem != null) { const p = r2(sum(R.B.filter(o => /^(Call|Put)$/.test(o.cpf)), o => (o.bs === 'Sell' ? 1 : -1) * (o.amt || 0))); add('(G) option premium = (B) option sells − buys', near(prem, p, 0.02), fmtN(prem) + ' vs ' + fmtN(p) + ' from ' + R.B.filter(o => /^(Call|Put)$/.test(o.cpf)).length + ' option trade(s)'); }
+    const brok = (g(R.G, null, /^Brokerage/) || {}).total, stt = (g(R.G, null, /Security Transaction Tax/) || {}).total;
+    if (brok != null) { const b = r2(sum(R.A, o => o.brok) + sum(R.C, o => o.brok) + sum(R.D, o => o.brok)); add('(G) brokerage + GST = (A) brokerage', near(-brok, b, 0.05), fmtN(-brok) + ' vs ' + fmtN(b)); }
+    if (stt != null) { const s = r2(sum(R.A, o => o.stt)); add('(G) STT = (A) STT', near(-stt, s, 0.05), fmtN(-stt) + ' vs ' + fmtN(s)); }
+  }
+  if (R.J.length) {
+    const sv = r2(sum(R.J, o => o.value)), nc = (g(R.E, 'Non-Cash Collateral', /^Closing/) || {}).total;
+    add('(J) securities total = printed total = (E) non-cash closing', near(sv, R.totals.J, 0.02) && (nc == null || near(sv, nc, 0.02)), fmtN(sv) + ' vs ' + fmtN(R.totals.J) + (nc != null ? ' vs ' + fmtN(nc) : ''));
+  }
+  add('Every line placed', R.warnings.length === 0, R.warnings.length ? R.warnings.length + ' line(s) could not be placed. See "Reader notes" on the Summary sheet.' : 'All text in the sections was placed.');
+  return C;
+}
+
+/* =====================================================================
+   EXCEL
+   ===================================================================== */
+function printSetup(ws, titleRow) {
+  ws.pageSetup = Object.assign(ws.pageSetup || {}, {orientation: 'landscape', paperSize: 9, fitToPage: true, fitToWidth: 1, fitToHeight: 0, margins: {left: 0.4, right: 0.4, top: 0.5, bottom: 0.5, header: 0.2, footer: 0.2}});
+  if (titleRow) ws.pageSetup.printTitlesRow = titleRow + ':' + titleRow;
+  ws.headerFooter = {oddFooter: '&L&8GMK Super Smart Tools · BofA CF statement to Excel&R&8Page &P of &N'};
+}
+function title(ws, R, t) {
+  const c = ws.getCell('A1'); c.value = t; c.font = font({bold: true, size: 14, color: {argb: NAVY}});
+  put(ws, 2, 1, (R.info.client || '') + ' · client code ' + (R.info.clientCode || '') + ' · statement date ' + (R.info.dateText || '') + ' · ' + R.fileName, null, {color: {argb: 'FF595959'}});
+}
+function table(ws, R, ttl, cols, rows, opts) {
+  title(ws, R, ttl);
+  const hr = 4; header(ws, hr, cols.map(c => c[0])); setW(ws, cols.map(c => c[2] || 12));
+  let r = hr + 1;
+  for (const o of rows) { cols.forEach((c, j) => { const v = typeof c[1] === 'function' ? c[1](o, r) : o[c[1]]; put(ws, r, j + 1, v == null ? null : v, c[3] || null); }); r++; }
+  const last = r - 1;
+  if (opts && opts.totals && rows.length) {
+    put(ws, r, 1, 'Total (follows filters)', null, {bold: true});
+    for (const k of opts.totals) { const j = cols.findIndex(c => c[1] === k); if (j < 0) continue; const L = colL(j + 1); const cell = put(ws, r, j + 1, {formula: 'SUBTOTAL(9,' + L + (hr + 1) + ':' + L + last + ')', result: r2(sum(rows, o => o[k]))}, cols[j][3] || F_AMT, {bold: true}); cell.fill = fill(LIGHT); cell.border = {top: {style: 'thin'}, bottom: {style: 'double'}}; }
+  }
+  ws.views = [{state: 'frozen', xSplit: opts && opts.xSplit || 0, ySplit: hr}];
+  if (rows.length) ws.autoFilter = {from: 'A' + hr, to: colL(cols.length) + last};
+  if (opts && opts.note) note(ws, r + 2, opts.note);
+  printSetup(ws, hr);
+  return {first: hr + 1, last};
+}
+const TXT = s => s;
+function buildWorkbook(ExcelJS, R) {
+  const wb = new ExcelJS.Workbook(); wb.creator = 'GMK Super Smart Tools'; wb.created = new Date(); wb.calcProperties.fullCalcOnLoad = true;
+  const S = wb.addWorksheet('Summary', {views: [{showGridLines: false}]});
+  if (R.A.length) table(wb.addWorksheet('A Trades Done'), R, '(A) Trades done for the day', [
+    ['Exchange', 'exchange', 9], ['Clearing member', 'member', 34], ['Trade status', 'status', 11], ['Count No.', 'countNo', 10], ['Scrip name', 'scrip', 40], ['Expiry', 'expiryDate', 11, F_DATE], ['Fut / Call / Put', 'cpf', 9],
+    ['Strike price', 'strike', 11, F_AMT], ['Buy / Sell', 'bs', 7], ['No. of contracts', 'cont', 10, F_INT], ['Contract multiplier', 'mult', 11, F_INT], ['Quantity', 'qty', 11, F_INT], ['Rate / premium', 'rate', 13, F_RATE],
+    ['Market / premium amount', 'amt', 17, F_AMT], ['Brokerage + GST', 'brok', 13, F_AMT], ['STT', 'stt', 11, F_AMT], ['PDF page', 'page', 7]], R.A, {totals: ['amt', 'brok', 'stt'], xSplit: 5});
+  if (R.B.length) table(wb.addWorksheet('B Trades Cleared'), R, '(B) Trades cleared for the day', [
+    ['Exchange', 'exchange', 9], ['Trading member', 'member', 34], ['Trade status', 'status', 11], ['Scrip name', 'scrip', 40], ['Expiry', 'expiryDate', 11, F_DATE], ['Fut / Call / Put', 'cpf', 9],
+    ['Strike price', 'strike', 11, F_AMT], ['Buy / Sell', 'bs', 7], ['No. of contracts', 'cont', 10, F_INT], ['Contract multiplier', 'mult', 11, F_INT], ['Quantity', 'qty', 11, F_INT], ['Rate / premium', 'rate', 13, F_RATE],
+    ['Market / premium amount', 'amt', 17, F_AMT], ['Clg charges + GST', 'clg', 12, F_AMT], ['PDF page', 'page', 7]], R.B, {totals: ['amt', 'clg'], xSplit: 4});
+  if (R.C.length) {
+    const ws = wb.addWorksheet('C Futures Positions');
+    table(ws, R, '(C) Futures contracts position statement', [
+      ['Scrip name', 'scrip', 40], ['Expiry', 'expiryDate', 11, F_DATE], ['Prev. sett. price', 'prev', 12, F_RATE], ['Open bal. qty (long / short −)', 'openQty', 14, F_INT], ['Open bal. value (A)', 'openVal', 17, F_SGN],
+      ['Net for the day qty', 'netQty', 12, F_INT], ['Net day value (B)', 'netVal', 17, F_SGN], ['Reversal for expiry', o => o.revQty != null ? o.revQty : (o.rev || null), 10], ['Closing bal. qty (D)', 'closing', 13, F_INT],
+      ['Sett. price (E)', 'sett', 12, F_RATE], ['MTM value (F = D × E)', 'mtm', 18, F_SGN], ['Gain / loss (G)', 'gain', 16, F_SGN], ['Brokerage / clg + GST', 'brok', 11, F_AMT],
+      ['Check: F − (A + B + C×E) − G', (o, r) => ({formula: 'ROUND(K' + r + '-(E' + r + '+G' + r + '+IF(ISNUMBER(H' + r + '),H' + r + ',0)*J' + r + ')-L' + r + ',2)', result: r2((o.gainCalc || 0) - (o.gain || 0))}), 14, F_SGN], ['PDF page', 'page', 7]],
+      R.C, {totals: ['openVal', 'netVal', 'mtm', 'gain', 'brok'], xSplit: 2, note: 'Column N recomputes each row\'s gain / loss with the statement\'s own formula G = F − (A + B + C×E); 0 means it ties. "(P)" in the reversal column means the open position on expiry is settled physically.'});
+  }
+  if (R.D.length) table(wb.addWorksheet('D Options Positions'), R, '(D) Options contracts position statement', [
+    ['Scrip name', 'scrip', 34], ['Expiry', 'expiryDate', 11, F_DATE], ['Call / Put', 'cp', 7], ['Strike price', 'strike', 12, F_AMT], ['Open bal. qty (long / short −)', 'open', 14, F_INT],
+    ['Day long qty', 'long', 11, F_INT], ['Day short qty', 'short', 11, F_INT], ['Exercised qty', 'exercised', 11, F_INT], ['Assigned qty', 'assigned', 11, F_INT], ['Closing bal. qty', 'closing', 13, F_INT],
+    ['Underlying price', 'under', 13, F_AMT], ['Status', 'status', 7], ['Exer. / assign value', 'exerVal', 14, F_AMT], ['Brokerage / clg + GST', 'brok', 11, F_AMT], ['PDF page', 'page', 7]], R.D, {xSplit: 1});
+  if (R.E.length || R.F.length || R.G.length) shEFG(wb.addWorksheet('Collateral Margin Payable', {views: [{showGridLines: false}]}), R);
+  if (R.J.length) table(wb.addWorksheet('J Govt Securities'), R, '(J) Government security annexure', [
+    ['Government security', 'name', 28], ['Security ID (ISIN)', 'isin', 15], ['Maturity date', 'maturity', 12], ['Quantity', 'qty', 14, F_INT], ['Value after haircut', 'value', 20, F_AMT], ['PDF page', 'page', 7]], R.J, {totals: ['value']});
+  shSummary(S, R);
+  return wb;
+}
+function shEFG(ws, R) {
+  title(ws, R, 'Collateral, margin and net payable / receivable');
+  setW(ws, [44, 20, 16, 20, 8]);
+  let r = 4;
+  const block = (t, rows) => {
+    if (!rows.length) return;
+    put(ws, r, 1, t, null, {bold: true, size: 11, color: {argb: NAVY}}); r++;
+    header(ws, r, ['Particulars', 'NSE (INR)', 'BSE (INR)', 'Total (INR)', 'PDF page']); r++;
+    let sub = null;
+    for (const x of rows) {
+      if (x.sub && x.sub !== sub && x.sub !== 'Particulars') { put(ws, r, 1, x.sub, null, {bold: true, italic: true}); r++; } sub = x.sub;
+      const bold = /^(Closing|Total|Excess|Collateral Excess)/i.test(x.label);
+      put(ws, r, 1, x.label, null, bold ? {bold: true} : null).border = BOX;
+      ['nse', 'bse', 'total'].forEach((k, j) => { const c = put(ws, r, j + 2, x[k], F_SGN, bold ? {bold: true} : null); c.border = BOX; if (bold) c.fill = fill(LIGHT); });
+      put(ws, r, 5, x.page); r++;
+    }
+    r++;
+  };
+  block('(E) Collateral balance', R.E); block('(F) Margin coverage', R.F); block('(G) Your net payable / receivable status', R.G);
+  note(ws, r, 'As printed. Blank = the statement shows no figure there.');
+  printSetup(ws);
+}
+function shSummary(ws, R) {
+  setW(ws, [52, 16, 60]); printSetup(ws);
+  const t = ws.getCell('A1'); t.value = 'BofA CF statement — consolidated derivatives statement to Excel'; t.font = font({bold: true, size: 14, color: {argb: NAVY}});
+  const I = R.info; let r = 3;
+  for (const [k, v] of [['Client name', I.client], ['Client code', I.clientCode], ['SEBI regn no.', I.sebi], ['Statement date', I.date], ['Address', I.address], ['Broker', I.broker], ['PDF file', R.fileName + ' · ' + R.pages + ' pages']]) {
+    put(ws, r, 1, k, null, {bold: true}); const c = put(ws, r, 2, v, v instanceof Date ? F_DATE : null); c.alignment = {horizontal: 'left'}; r++;
+  }
+  r++; put(ws, r, 1, 'What is in this file', null, {bold: true, size: 11, color: {argb: NAVY}}); r++;
+  header(ws, r, ['Sheet', 'Rows', 'Key figure']); r++;
+  const T = R.totals.C.find(x => /Total for the day/i.test(x.label));
+  const lines = [['A Trades Done', R.A.length, 'Amount ' + fmtN(r2(sum(R.A, o => o.amt))) + ' · brokerage ' + fmtN(r2(sum(R.A, o => o.brok))) + ' · STT ' + fmtN(r2(sum(R.A, o => o.stt)))],
+    ['B Trades Cleared', R.B.length, 'Amount ' + fmtN(r2(sum(R.B, o => o.amt))) + ' · ' + [...new Set(R.B.map(o => o.member))].length + ' trading member(s)'],
+    ['C Futures Positions', R.C.length, T ? 'MTM value ' + fmtN(T.nums[0]) + ' · gain / loss ' + fmtN(T.nums[1]) : ''],
+    ['D Options Positions', R.D.length, ''], ['Collateral Margin Payable', R.E.length + R.F.length + R.G.length, ''], ['J Govt Securities', R.J.length, R.totals.J != null ? 'Total ' + fmtN(R.totals.J) : '']];
+  for (const [a, b, c] of lines) { put(ws, r, 1, a).border = BOX; put(ws, r, 2, b, F_INT).border = BOX; put(ws, r, 3, c).border = BOX; r++; }
+  r++; put(ws, r, 1, 'Checks', null, {bold: true, size: 11, color: {argb: NAVY}}); r++;
+  header(ws, r, ['Check', 'Status', 'Detail']); r++;
+  for (const c of R.checks) { put(ws, r, 1, c.name).border = BOX; const s = put(ws, r, 2, c.status, null, {bold: true}); s.border = BOX; s.alignment = {horizontal: 'center'}; s.fill = fill(c.status === 'OK' ? GREEN : c.status === 'CHECK' ? AMBER : LIGHT); const d = put(ws, r, 3, c.detail); d.border = BOX; d.alignment = {wrapText: true, vertical: 'top'}; ws.getCell(r, 1).alignment = {wrapText: true, vertical: 'top'}; r++; }
+  if (R.warnings.length) { r++; put(ws, r, 1, 'Reader notes — lines that could not be placed (check against the PDF)', null, {bold: true, size: 11, color: {argb: NAVY}}); r++; for (const w of R.warnings.slice(0, 300)) { put(ws, r, 1, w.msg); put(ws, r, 2, 'Page ' + w.page); put(ws, r, 3, w.text); r++; } }
+}
+
+function buildRegister(ExcelJS, list) {
+  const wb = new ExcelJS.Workbook(); wb.creator = 'GMK Super Smart Tools';
+  const ws = wb.addWorksheet('Register', {views: [{state: 'frozen', xSplit: 3, ySplit: 1}]});
+  const H = ['#', 'Statement date', 'Client code', 'Client name', 'PDF file', 'Pages', '(A) trades', '(B) trades', '(C) futures rows', '(D) options rows', '(A) brokerage + GST', '(A) STT', '(C) MTM gain / loss', '(G) option premium', '(G) excess / (deficit)', 'Total collateral', 'Total margin', 'Checks', 'Issues'];
+  header(ws, 1, H); setW(ws, [4, 12, 10, 32, 36, 7, 9, 9, 10, 10, 15, 13, 18, 15, 18, 20, 20, 9, 60]);
+  const rows = list.slice().sort((a, b) => (a.info.date || 0) - (b.info.date || 0));
+  const gv = (arr, re) => (arr.find(x => re.test(x.label)) || {}).total;
+  rows.forEach((R, i) => {
+    const bad = R.checks.filter(c => c.status === 'CHECK'), T = R.totals.C.find(x => /Total for the day/i.test(x.label));
+    const v = [i + 1, R.info.date, R.info.clientCode, R.info.client, R.fileName, R.pages, R.A.length, R.B.length, R.C.length, R.D.length, r2(sum(R.A, o => o.brok)), r2(sum(R.A, o => o.stt)), T ? T.nums[1] : null,
+      gv(R.G, /Premium/), gv(R.G, /^Excess/), gv(R.E, /^Total Collateral Available/), gv(R.F, /^Total Margin/), bad.length ? 'CHECK' : 'OK', bad.map(c => c.name + ': ' + c.detail).join(' | ')];
+    v.forEach((x, j) => { const c = put(ws, i + 2, j + 1, x, j === 1 ? F_DATE : j >= 10 && j <= 16 ? F_SGN : j >= 5 && j <= 9 ? F_INT : null); if (j === 2) c.numFmt = '@'; if (j === 17) { c.fill = fill(bad.length ? AMBER : GREEN); c.font = font({bold: true}); c.alignment = {horizontal: 'center'}; } });
+  });
+  ws.autoFilter = {from: 'A1', to: colL(H.length) + (rows.length + 1)};
+  printSetup(ws, 1);
+  return wb;
+}
+function outName(R) {
+  return ('BofA CF Statement ' + (R.info.clientCode || '') + ' ' + (ymd(R.info.date) || R.fileName.replace(/\.pdf$/i, ''))).replace(/[^A-Za-z0-9 ._\-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.xlsx';
+}
+function looksLike(text) { return /Consolidated Derivatives Statement/i.test(text) && /BofA Securities/i.test(text); }
+
+const api = {parse, buildWorkbook, buildRegister, outName, TYPE_NAMES, looksLike};
+if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.GMKBF = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script>/* GMK Document Studio — Citi bank statement (.txt, Citibank GCIB layout) reader + Excel writer (needs GMKEY helpers).
+   Transaction rules are the ones from the earlier "Bank Statement Converter": a transaction line is
+   "  dd.Mon yyyy  description   amount" (negative = debit), the lines under it (time-stamped or plain) are its particulars,
+   "TRN REF NO:" ends it, and "BALANCE AS ON dd.Mon yyyy **amount[CR]" gives the balance after it. */
+(function (root) {
+'use strict';
+const EY = root.GMKEY || (typeof require !== 'undefined' ? require('./ey-core.js') : null);
+const {fmtN, r2, sum} = EY._h;
+const {NAVY, LIGHT, GREEN, AMBER, F_AMT, F_DATE, BOX, font, fill, colL, setW, header, note, put} = EY._x;
+const F_BAL = '#,##0.00;\\-#,##0.00;0.00';
+const TYPE_NAMES = {stmt: 'Statement'};
+const MON = {JAN: 0, FEB: 1, MAR: 2, APR: 3, MAY: 4, JUN: 5, JUL: 6, AUG: 7, SEP: 8, OCT: 9, NOV: 10, DEC: 11};
+const dmy = s => { const m = String(s).match(/(\d{2})\.(\w{3})\s(\d{4})/); return m && MON[m[2].toUpperCase()] != null ? new Date(Date.UTC(+m[3], MON[m[2].toUpperCase()], +m[1])) : null; };
+const fmtD = d => d ? String(d.getUTCDate()).padStart(2, '0') + '-' + ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][d.getUTCMonth()] + '-' + d.getUTCFullYear() : '';
+const tie = (a, b) => a != null && b != null && Math.abs(a - b) < 0.005;
+
+function parse(text, fileName) {
+  const lines = String(text).replace(/^\uFEFF/, '').split('\n');
+  const R = {issuer: 'Citi', fileName, pages: 1, pageTypes: ['stmt'], lineCount: lines.length, warnings: [], checks: [], info: {clientName: ''}, rows: [], balances: [], headLines: [], opening: null};
+  const RX_TXN = /^\s{2}(\d{2}\.\w{3}\s\d{4})\s+(.+?)\s{2,}(-[\d,]+\.?\d*|[\d,]+\.?\d*)\s*$/;
+  const RX_BAL = /\s+BALANCE AS ON (\d{2}\.\w{3}\s\d{4})\s+\*\*([\d,]+\.?\d*)(CR)?/;
+  let i = 0;
+  while (i < lines.length) {
+    const line = lines[i];
+    const txnM = line.match(RX_TXN), balM = line.match(RX_BAL);
+    if (txnM) {
+      const amount = parseFloat(txnM[3].replace(/,/g, ''));
+      const desc = [txnM[2].trim()]; let trnRef = '', j = i + 1;
+      while (j < lines.length && j < i + 20) {
+        const cont = lines[j];
+        if (/^\s{2}\d{2}\.\w{3}\s\d{4}/.test(cont)) break;
+        if (/^\s+BALANCE AS ON/.test(cont)) break;
+        const trn = cont.match(/TRN REF NO:(\S+)/); if (trn) { trnRef = trn[1]; j++; break; }
+        const tm = cont.match(/^\s+\d{2}:\d{2}:\d{2}\s+(.+)/);
+        if (tm) { const x = tm[1].trim(); if (x && x !== '/') desc.push(x); }
+        else { const s = cont.trim(); if (s && s !== '/' && !/^0{10,}$/.test(s)) desc.push(s); }
+        j++;
+      }
+      R.rows.push({sr: R.rows.length + 1, line: i + 1, dateText: txnM[1], date: dmy(txnM[1]), particulars: desc.join('\n'), debit: amount < 0 ? Math.abs(amount) : null, credit: amount >= 0 ? amount : null, balance: null, trnRef});
+      i++; continue;
+    }
+    if (balM) {
+      let bal = parseFloat(balM[2].replace(/,/g, '')); if (!balM[3]) bal = -bal;
+      const b = {line: i + 1, dateText: balM[1], date: dmy(balM[1]), balance: bal, after: null};
+      let k = R.rows.length - 1; while (k >= 0 && R.rows[k].balance !== null) k--;
+      if (k >= 0) { R.rows[k].balance = bal; b.after = k; }
+      else if (!R.rows.length && R.opening == null) { R.opening = bal; b.opening = true; }
+      else warn(R, i + 1, 'Balance line with no transaction to attach to', line.trim());
+      R.balances.push(b); i++; continue;
+    }
+    if (!R.rows.length && line.trim() && R.headLines.length < 12) R.headLines.push(line.trim());
+    i++;
+  }
+  // header facts read from the text itself (nothing typed in)
+  const head = R.headLines.join(' \n ');
+  const acc = String(text).match(/(?:ACCOUNT|A\/C)\s*(?:NO\.?|NUMBER)?\s*[:\-]?\s*(\d{6,})/i);
+  R.info.accountNo = acc ? acc[1] : '';
+  const cur = String(text).match(/\b(USD|INR|EUR|GBP|JPY|SGD|HKD)\b/); R.info.currency = cur ? cur[1] : '';
+  R.info.from = R.rows.length ? R.rows[0].date : null; R.info.to = R.rows.length ? R.rows[R.rows.length - 1].date : null;
+  const per = head.match(/(\d{1,2}\s?[A-Z]{3}\s?\d{4})\s*(?:TO|-)\s*(\d{1,2}\s?[A-Z]{3}\s?\d{4})/i); R.info.periodText = per ? per[1] + ' to ' + per[2] : (R.info.from ? fmtD(R.info.from) + ' to ' + fmtD(R.info.to) + ' (first to last transaction)' : '');
+  R.info.clientName = (R.headLines.find(l => /BANK|LTD|LIMITED|N\.A\.|ASSOCIATION|FUND/i.test(l)) || R.headLines[0] || fileName).replace(/\s{2,}/g, ' ').slice(0, 90);
+  // running balance: opening (printed before the first transaction) or worked back from the first printed balance
+  let open = R.opening, derived = false;
+  const firstB = R.rows.findIndex(x => x.balance != null);
+  if (open == null && firstB >= 0) { open = r2(R.rows[firstB].balance - sum(R.rows.slice(0, firstB + 1), x => (x.credit || 0) - (x.debit || 0))); derived = true; }
+  R.openingUsed = open; R.openingDerived = derived;
+  let run = open, breaks = 0, first = null;
+  for (const x of R.rows) {
+    if (run != null) run = r2(run + (x.credit || 0) - (x.debit || 0)); x.run = run;
+    if (x.balance != null && run != null) { x.diff = r2(run - x.balance); if (Math.abs(x.diff) >= 0.005) { breaks++; if (!first) first = x; } }
+  }
+  R.breaks = breaks; R.firstBreak = first;
+  R.tot = {dr: r2(sum(R.rows, x => x.debit)), cr: r2(sum(R.rows, x => x.credit)), nDr: R.rows.filter(x => x.debit != null).length, nCr: R.rows.filter(x => x.credit != null).length};
+  const lastB = R.rows.slice().reverse().find(x => x.balance != null); R.closing = lastB ? lastB.balance : null;
+  R.checks = buildChecks(R);
+  return R;
+}
+const warn = (R, l, m, t) => R.warnings.push({page: l, msg: m, text: t ? String(t).slice(0, 160) : ''});
+
+function buildChecks(R) {
+  const C = [], add = (name, ok, detail) => C.push({name, status: ok === null ? 'INFO' : ok ? 'OK' : 'CHECK', detail});
+  add('Transactions found', R.rows.length > 0, R.rows.length ? R.rows.length + ' transactions (' + R.tot.nDr + ' debits, ' + R.tot.nCr + ' credits) from ' + R.lineCount + ' lines' : 'No line in the "  dd.Mon yyyy  description  amount" layout. Is this a Citi .txt statement?');
+  if (!R.rows.length) return C;
+  const withBal = R.rows.filter(x => x.balance != null).length;
+  add('Balance lines read', withBal > 0, withBal + ' "BALANCE AS ON" figure(s) attached to transactions' + (R.opening != null ? '; opening ' + fmtN(R.opening, 2) + ' printed before the first transaction' : ''));
+  add('Running balance', withBal ? R.breaks === 0 : null, !withBal ? 'No printed balances to check against' : R.breaks ? R.breaks + ' printed balance(s) do not equal opening + credits − debits; first on ' + R.firstBreak.dateText + ' (line ' + R.firstBreak.line + ')' :
+    'Every printed balance = opening ' + fmtN(R.openingUsed, 2) + (R.openingDerived ? ' (worked back from the first printed balance)' : '') + ' + credits − debits');
+  const noRef = R.rows.filter(x => !x.trnRef).length;
+  add('TRN reference on every transaction', noRef === 0 ? true : null, noRef ? noRef + ' transaction(s) have no "TRN REF NO:" line' : 'All ' + R.rows.length + ' have one');
+  const noDate = R.rows.filter(x => !x.date).length;
+  if (noDate) add('Dates read', false, noDate + ' date(s) could not be read');
+  add('Every line placed', R.warnings.length === 0, R.warnings.length ? R.warnings.length + ' line(s) could not be placed. See "Reader notes" on the Summary sheet.' : 'All balance lines attached.');
+  return C;
+}
+
+/* ---------------- Excel ---------------- */
+function printSetup(ws, titleRow) {
+  ws.pageSetup = Object.assign(ws.pageSetup || {}, {orientation: 'landscape', paperSize: 9, fitToPage: true, fitToWidth: 1, fitToHeight: 0, margins: {left: 0.4, right: 0.4, top: 0.5, bottom: 0.5, header: 0.2, footer: 0.2}});
+  if (titleRow) ws.pageSetup.printTitlesRow = titleRow + ':' + titleRow;
+  ws.headerFooter = {oddFooter: '&L&8GMK Super Smart Tools · Citi bank statement to Excel&R&8Page &P of &N'};
+}
+function buildWorkbook(ExcelJS, R) {
+  const wb = new ExcelJS.Workbook(); wb.creator = 'GMK Super Smart Tools'; wb.created = new Date(); wb.calcProperties.fullCalcOnLoad = true;
+  const Sm = wb.addWorksheet('Summary', {views: [{showGridLines: false}]});
+  const ws = wb.addWorksheet('Bank Statement', {views: [{state: 'frozen', xSplit: 0, ySplit: 6}], properties: {tabColor: {argb: NAVY}}});
+  const cu = R.info.currency ? ' (' + R.info.currency + ')' : '';
+  setW(ws, [6, 13, 52, 17, 17, 19, 26, 19, 14, 8]);
+  const t = ws.getCell('A1'); t.value = R.info.clientName; t.font = font({bold: true, size: 14, color: {argb: NAVY}});
+  put(ws, 2, 1, (R.info.accountNo ? 'Account No. ' + R.info.accountNo + ' · ' : '') + R.info.periodText, null, {color: {argb: 'FF595959'}});
+  put(ws, 3, 1, R.headLines.slice(1, 4).join(' · ').replace(/\s{2,}/g, ' '), null, {color: {argb: 'FF595959'}});
+  put(ws, 4, 1, 'Totals: debits ' + fmtN(R.tot.dr, 2) + ' (' + R.tot.nDr + ') · credits ' + fmtN(R.tot.cr, 2) + ' (' + R.tot.nCr + ') · closing balance ' + fmtN(R.closing, 2), null, {bold: true, color: {argb: NAVY}});
+  header(ws, 6, ['Sr', 'Date', 'Particulars (as in the statement)', 'Debit' + cu, 'Credit' + cu, 'Balance' + cu + ' as printed', 'TRN Reference', 'Running balance', 'Check (0 = ties)', 'Line in file']);
+  let r = 7;
+  put(ws, r, 3, 'Opening balance' + (R.openingDerived ? ' (worked back from the first printed balance)' : ''), null, {bold: true});
+  put(ws, r, 8, R.openingUsed, F_BAL, {bold: true});
+  for (let c = 1; c <= 10; c++) ws.getCell(r, c).fill = fill(LIGHT);
+  const first = r + 1; r++;
+  for (const x of R.rows) {
+    put(ws, r, 1, x.sr); put(ws, r, 2, x.date, F_DATE);
+    const p = put(ws, r, 3, x.particulars); p.alignment = {wrapText: true, vertical: 'top'};
+    put(ws, r, 4, x.debit, F_AMT); put(ws, r, 5, x.credit, F_AMT); put(ws, r, 6, x.balance, F_BAL); put(ws, r, 7, x.trnRef);
+    put(ws, r, 8, {formula: 'ROUND(H' + (r - 1) + '+E' + r + '-D' + r + ',2)', result: x.run}, F_BAL);
+    const ck = put(ws, r, 9, {formula: 'IF(F' + r + '="","",ROUND(H' + r + '-F' + r + ',2))', result: x.balance == null ? '' : x.diff}, F_BAL); if (x.diff) ck.fill = fill(AMBER);
+    put(ws, r, 10, x.line);
+    for (let c = 1; c <= 10; c++) if (c !== 3) ws.getCell(r, c).alignment = Object.assign({vertical: 'top'}, c === 2 ? {horizontal: 'left'} : {});
+    r++;
+  }
+  const last = r - 1;
+  put(ws, r, 3, 'Total (follows filters)', null, {bold: true});
+  for (const [c, k] of [[4, 'dr'], [5, 'cr']]) { const L = colL(c); const cell = put(ws, r, c, {formula: 'SUBTOTAL(9,' + L + first + ':' + L + last + ')', result: R.tot[k]}, F_AMT, {bold: true}); cell.fill = fill(LIGHT); cell.border = {top: {style: 'thin'}, bottom: {style: 'double'}}; }
+  ws.autoFilter = {from: 'A6', to: 'J' + last};
+  note(ws, r + 2, 'Particulars keeps every description line of a transaction in one cell, as in the statement. Running balance = opening + credits − debits; the check column compares it with each printed "BALANCE AS ON" figure.');
+  printSetup(ws, 6);
+  // summary
+  setW(Sm, [34, 24, 70]); printSetup(Sm);
+  const s1 = Sm.getCell('A1'); s1.value = 'Citi bank statement (TXT) — statement to Excel'; s1.font = font({bold: true, size: 14, color: {argb: NAVY}});
+  let q = 3;
+  for (const [k, v, f] of [['Statement / account holder', R.info.clientName], ['Account No.', R.info.accountNo || 'not found in the file'], ['Period', R.info.periodText], ['Currency', R.info.currency || 'not stated in the file'], ['Opening balance', R.openingUsed, F_BAL], ['Total debits (' + R.tot.nDr + ')', R.tot.dr, F_AMT], ['Total credits (' + R.tot.nCr + ')', R.tot.cr, F_AMT], ['Net movement', r2(R.tot.cr - R.tot.dr), F_BAL], ['Closing balance (last printed)', R.closing, F_BAL], ['Text file', R.fileName + ' · ' + R.lineCount + ' lines']]) {
+    put(Sm, q, 1, k, null, {bold: true}); const c = put(Sm, q, 2, v, f || null); c.alignment = {horizontal: f ? 'right' : 'left'}; q++;
+  }
+  if (R.headLines.length) { q++; put(Sm, q, 1, 'Header lines as printed', null, {bold: true, size: 11, color: {argb: NAVY}}); q++; for (const l of R.headLines) { put(Sm, q, 1, l.replace(/\s{2,}/g, '  ')); q++; } }
+  q++; put(Sm, q, 1, 'Checks', null, {bold: true, size: 11, color: {argb: NAVY}}); q++;
+  header(Sm, q, ['Check', 'Status', 'Detail']); q++;
+  for (const c of R.checks) { put(Sm, q, 1, c.name).border = BOX; const s = put(Sm, q, 2, c.status, null, {bold: true}); s.border = BOX; s.alignment = {horizontal: 'center'}; s.fill = fill(c.status === 'OK' ? GREEN : c.status === 'CHECK' ? AMBER : LIGHT); const d = put(Sm, q, 3, c.detail); d.border = BOX; d.alignment = {wrapText: true}; q++; }
+  if (R.warnings.length) { q++; put(Sm, q, 1, 'Reader notes', null, {bold: true}); q++; for (const w of R.warnings) { put(Sm, q, 1, w.msg); put(Sm, q, 2, 'Line ' + w.page); put(Sm, q, 3, w.text); q++; } }
+  return wb;
+}
+function buildRegister(ExcelJS, list) {
+  const wb = new ExcelJS.Workbook(); wb.creator = 'GMK Super Smart Tools';
+  const ws = wb.addWorksheet('Register', {views: [{state: 'frozen', xSplit: 2, ySplit: 1}]});
+  const H = ['#', 'Account No.', 'Statement', 'Period', 'Text file', 'Transactions', 'Debits', 'Credits', 'Total debits', 'Total credits', 'Opening balance', 'Closing balance', 'Checks', 'Issues'];
+  header(ws, 1, H); setW(ws, [4, 14, 36, 34, 34, 11, 8, 8, 17, 17, 18, 18, 9, 60]);
+  list.forEach((R, i) => {
+    const bad = R.checks.filter(c => c.status === 'CHECK');
+    [i + 1, R.info.accountNo, R.info.clientName, R.info.periodText, R.fileName, R.rows.length, R.tot.nDr, R.tot.nCr, R.tot.dr, R.tot.cr, R.openingUsed, R.closing, bad.length ? 'CHECK' : 'OK', bad.map(c => c.name + ': ' + c.detail).join(' | ')]
+      .forEach((v, j) => { const c = put(ws, i + 2, j + 1, v, j >= 8 && j <= 11 ? F_BAL : null); if (j === 1) c.numFmt = '@'; if (j === 12) { c.fill = fill(bad.length ? AMBER : GREEN); c.font = font({bold: true}); c.alignment = {horizontal: 'center'}; } });
+  });
+  ws.autoFilter = {from: 'A1', to: colL(H.length) + (list.length + 1)};
+  printSetup(ws, 1);
+  return wb;
+}
+function outName(R) { return (R.fileName.replace(/\.txt$/i, '') + ' - Citi statement').replace(/[^A-Za-z0-9 ._\-]+/g, ' ').replace(/\s+/g, ' ').trim() + '.xlsx'; }
+
+const api = {parse, buildWorkbook, buildRegister, outName, TYPE_NAMES};
+if (typeof module !== 'undefined' && module.exports) module.exports = api; else root.GMKCT = api;
+})(typeof window !== 'undefined' ? window : globalThis);
+</script>
+<script type="text/plain" id="bonusSrc">PCFET0NUWVBFIGh0bWw+CjxodG1sIGxhbmc9ImVuIj4KPGhlYWQ+CjxtZXRhIGNoYXJzZXQ9InV0Zi04Ij4KPG1ldGEgbmFtZT0idmlld3BvcnQiIGNvbnRlbnQ9IndpZHRoPWRldmljZS13aWR0aCxpbml0aWFsLXNjYWxlPTEiPgo8bWV0YSBodHRwLWVxdWl2PSJDb250ZW50LVNlY3VyaXR5LVBvbGljeSIgY29udGVudD0iZGVmYXVsdC1zcmMgJ25vbmUnOyBzY3JpcHQtc3JjICd1bnNhZmUtaW5saW5lJzsgc3R5bGUtc3JjICd1bnNhZmUtaW5saW5lJzsgaW1nLXNyYyBkYXRhOjsgY29ubmVjdC1zcmMgJ25vbmUnIj4KPHRpdGxlPkdNSyBCb251cyBTdHJpcHBpbmc8L3RpdGxlPgo8c3R5bGU+Cjpyb290ey0tYmc6I2YyZjRmOTstLWxpbmU6I2UzZTdlZjstLXRleHQ6IzBlMWEyZTstLW11dGVkOiM1YTZhODA7LS1mYWludDojOGI5N2FhOy0tYnJhbmQ6IzFkM2I5ZTstLWJyYW5kLTI6IzJmNWJlYTstLWJyYW5kLXNvZnQ6I2VkZjFmZjsKLS1vazojMTM3YTNkOy0tb2stc29mdDojZTZmNWVjOy0td2FybjojYTg1YTA2Oy0td2Fybi1zb2Z0OiNmZGYyZTE7LS1iYWQ6I2I3MjQyNDstLWJhZC1zb2Z0OiNmZGVhZWE7LS1ncmFkLWJyYW5kOmxpbmVhci1ncmFkaWVudCgxMzVkZWcsIzBiMmE3YSAwJSwjMWY0ZmQ4IDU1JSwjNGY4YmZmIDEwMCUpfQoqe2JveC1zaXppbmc6Ym9yZGVyLWJveDttYXJnaW46MDtwYWRkaW5nOjB9CmJvZHl7Zm9udC1mYW1pbHk6SW50ZXIsc3lzdGVtLXVpLC1hcHBsZS1zeXN0ZW0sIlNlZ29lIFVJIixSb2JvdG8sc2Fucy1zZXJpZjtjb2xvcjp2YXIoLS10ZXh0KTtmb250LXNpemU6MTRweDtsaW5lLWhlaWdodDoxLjQ1Oy13ZWJraXQtZm9udC1zbW9vdGhpbmc6YW50aWFsaWFzZWQ7bWluLWhlaWdodDoxMDB2aDsKYmFja2dyb3VuZDpyYWRpYWwtZ3JhZGllbnQoMTAwMHB4IDUwMHB4IGF0IDAlIDAlLCNlNmVjZmYgMCUsdHJhbnNwYXJlbnQgNjAlKSxyYWRpYWwtZ3JhZGllbnQoOTAwcHggNTAwcHggYXQgMTAwJSAwJSwjZTNmNGY3IDAlLHRyYW5zcGFyZW50IDU1JSksdmFyKC0tYmcpO2JhY2tncm91bmQtYXR0YWNobWVudDpmaXhlZH0KYnV0dG9ue2ZvbnQ6aW5oZXJpdDtjdXJzb3I6cG9pbnRlcjtib3JkZXI6MDtiYWNrZ3JvdW5kOm5vbmU7Y29sb3I6aW5oZXJpdH1pbnB1dHtmb250OmluaGVyaXR9Ci5pY3tmbGV4Om5vbmU7ZGlzcGxheTppbmxpbmUtYmxvY2s7dmVydGljYWwtYWxpZ246bWlkZGxlfS5oaWRkZW57ZGlzcGxheTpub25lIWltcG9ydGFudH0KLnRvcHtwb3NpdGlvbjpzdGlja3k7dG9wOjA7ei1pbmRleDo1O2JhY2tncm91bmQ6cmdiYSgyNTUsMjU1LDI1NSwuODUpO2JhY2tkcm9wLWZpbHRlcjpibHVyKDEwcHgpO2JvcmRlci1ib3R0b206MXB4IHNvbGlkIHZhcigtLWxpbmUpfQoudG9wLWlue21heC13aWR0aDoxMDgwcHg7bWFyZ2luOjAgYXV0bztwYWRkaW5nOjEycHggMjRweDtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxMnB4fQoubG9nb3t3aWR0aDo0MHB4O2hlaWdodDo0MHB4O2JvcmRlci1yYWRpdXM6MTJweDtkaXNwbGF5OmdyaWQ7cGxhY2UtaXRlbXM6Y2VudGVyO2NvbG9yOiNmZmY7YmFja2dyb3VuZDp2YXIoLS1ncmFkLWJyYW5kKTtmb250LXdlaWdodDo4MDA7Zm9udC1zaXplOjEzcHg7Ym94LXNoYWRvdzowIDhweCAyMHB4IHJnYmEoNDcsOTEsMjM0LC4zNSl9Ci5idHtmb250LXdlaWdodDo4MDA7Zm9udC1zaXplOjE3cHg7bGV0dGVyLXNwYWNpbmc6LS4wMWVtfS5idCBzcGFue2JhY2tncm91bmQ6dmFyKC0tZ3JhZC1icmFuZCk7LXdlYmtpdC1iYWNrZ3JvdW5kLWNsaXA6dGV4dDtiYWNrZ3JvdW5kLWNsaXA6dGV4dDtjb2xvcjp0cmFuc3BhcmVudH0uYnN7Zm9udC1zaXplOjEycHg7Y29sb3I6dmFyKC0tbXV0ZWQpfQouc3B7ZmxleDoxfQoucGFnZXttYXgtd2lkdGg6MTA4MHB4O21hcmdpbjowIGF1dG87cGFkZGluZzoyNnB4IDI0cHggNjBweH0KaDF7Zm9udC1zaXplOjI2cHg7Zm9udC13ZWlnaHQ6ODAwO2xldHRlci1zcGFjaW5nOi0uMDJlbX0ubGVhZHtjb2xvcjp2YXIoLS1tdXRlZCk7bWFyZ2luOjRweCAwIDE4cHg7bWF4LXdpZHRoOjgyMHB4fQouZHJvcHtib3JkZXI6MnB4IGRhc2hlZCAjYzVjZmU2O2JvcmRlci1yYWRpdXM6MThweDtiYWNrZ3JvdW5kOnJnYmEoMjU1LDI1NSwyNTUsLjcpO3BhZGRpbmc6MjZweDtkaXNwbGF5OmZsZXg7YWxpZ24taXRlbXM6Y2VudGVyO2dhcDoxOHB4O3RyYW5zaXRpb246LjJzfQpib2R5LmRyb3BwaW5nIC5kcm9we2JvcmRlci1jb2xvcjp2YXIoLS1icmFuZC0yKTtiYWNrZ3JvdW5kOnZhcigtLWJyYW5kLXNvZnQpfQouZHJvcCAuZC1pY3t3aWR0aDo1MnB4O2hlaWdodDo1MnB4O2JvcmRlci1yYWRpdXM6MTRweDtkaXNwbGF5OmdyaWQ7cGxhY2UtaXRlbXM6Y2VudGVyO2JhY2tncm91bmQ6dmFyKC0tYnJhbmQtc29mdCk7Y29sb3I6dmFyKC0tYnJhbmQtMil9Ci5idG57ZGlzcGxheTppbmxpbmUtZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjdweDtwYWRkaW5nOjlweCAxNXB4O2JvcmRlci1yYWRpdXM6MTFweDtmb250LXdlaWdodDo2MDA7YmFja2dyb3VuZDojZmZmO2JvcmRlcjoxcHggc29saWQgdmFyKC0tbGluZSk7Ym94LXNoYWRvdzowIDFweCAycHggcmdiYSgxNiwyNCw0MCwuMDUpfQouYnRuOmhvdmVye2JvcmRlci1jb2xvcjojYzVjZmU2fS5idG4ucHJpbWFyeXtiYWNrZ3JvdW5kOnZhcigtLWdyYWQtYnJhbmQpO2NvbG9yOiNmZmY7Ym9yZGVyOjA7Ym94LXNoYWRvdzowIDZweCAxNnB4IHJnYmEoNDcsOTEsMjM0LC4zKX0KLmJ0bltkaXNhYmxlZF17b3BhY2l0eTouNDU7Y3Vyc29yOm5vdC1hbGxvd2VkfQouaWNvbmJ0bnt3aWR0aDozMHB4O2hlaWdodDozMHB4O2JvcmRlci1yYWRpdXM6OXB4O2Rpc3BsYXk6Z3JpZDtwbGFjZS1pdGVtczpjZW50ZXI7Y29sb3I6dmFyKC0tZmFpbnQpfS5pY29uYnRuOmhvdmVye2JhY2tncm91bmQ6I2YwZjJmNztjb2xvcjp2YXIoLS1iYWQpfQouY2FyZHtiYWNrZ3JvdW5kOiNmZmY7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjE4cHg7cGFkZGluZzoxOHB4O21hcmdpbi10b3A6MTZweDtib3gtc2hhZG93OjAgMXB4IDNweCByZ2JhKDE2LDI0LDQwLC4wNil9Ci5mLWh7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2FsaWduLWl0ZW1zOmZsZXgtc3RhcnQ7Z2FwOjEycHg7bWFyZ2luLWJvdHRvbToxMnB4fQouZi1pZHtmb250OjgwMCAxOHB4IHVpLW1vbm9zcGFjZSxTRk1vbm8tUmVndWxhcixDb25zb2xhcyxtb25vc3BhY2U7Y29sb3I6dmFyKC0tYnJhbmQpfS5mLW57Y29sb3I6dmFyKC0tbXV0ZWQpO2ZvbnQtc2l6ZToxM3B4fQouZi1maWxlc3tkaXNwbGF5OmZsZXg7Z2FwOjZweDthbGlnbi1pdGVtczpjZW50ZXI7ZmxleC13cmFwOndyYXA7anVzdGlmeS1jb250ZW50OmZsZXgtZW5kfQouY2hpcHtkaXNwbGF5OmlubGluZS1mbGV4O2FsaWduLWl0ZW1zOmNlbnRlcjtnYXA6NHB4O2ZvbnQtc2l6ZToxMS41cHg7Zm9udC13ZWlnaHQ6NzAwO3BhZGRpbmc6M3B4IDlweDtib3JkZXItcmFkaXVzOjk5OXB4O2JhY2tncm91bmQ6I2VlZjFmNjtjb2xvcjp2YXIoLS1tdXRlZCk7d2hpdGUtc3BhY2U6bm93cmFwfQouY2hpcC5va3tiYWNrZ3JvdW5kOnZhcigtLW9rLXNvZnQpO2NvbG9yOnZhcigtLW9rKX0uY2hpcC53YXJue2JhY2tncm91bmQ6dmFyKC0td2Fybi1zb2Z0KTtjb2xvcjp2YXIoLS13YXJuKX0KLmNhc2V7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjE0cHg7cGFkZGluZzoxNHB4O21hcmdpbi10b3A6MTBweDtiYWNrZ3JvdW5kOiNmYmZjZmV9Ci5jLWh7ZGlzcGxheTpmbGV4O2p1c3RpZnktY29udGVudDpzcGFjZS1iZXR3ZWVuO2dhcDoxMHB4O2FsaWduLWl0ZW1zOmZsZXgtc3RhcnR9Ci5tb25ve2ZvbnQtZmFtaWx5OnVpLW1vbm9zcGFjZSxTRk1vbm8tUmVndWxhcixDb25zb2xhcyxtb25vc3BhY2U7Zm9udC1zaXplOjEycHh9Lm11dGVke2NvbG9yOnZhcigtLW11dGVkKX0uc217Zm9udC1zaXplOjEyLjVweH0KLnJke2Rpc3BsYXk6ZmxleDtmbGV4LXdyYXA6d3JhcDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjEycHg7bWFyZ2luOjEwcHggMCA0cHh9LnJkIGxhYmVse2Rpc3BsYXk6ZmxleDthbGlnbi1pdGVtczpjZW50ZXI7Z2FwOjhweDtmb250LXdlaWdodDo2MDA7Zm9udC1zaXplOjEzcHh9Ci5yZCBpbnB1dHtwYWRkaW5nOjdweCAxMHB4O2JvcmRlcjoxcHggc29saWQgdmFyKC0tbGluZSk7Ym9yZGVyLXJhZGl1czoxMHB4O2JhY2tncm91bmQ6I2ZmZn0ucmQgYXtjb2xvcjp2YXIoLS1icmFuZC0yKTtmb250LXdlaWdodDo2MDB9Ci5ub3Rle2JhY2tncm91bmQ6I2Y1ZjdmYjtib3JkZXI6MXB4IHNvbGlkIHZhcigtLWxpbmUpO2JvcmRlci1yYWRpdXM6MTFweDtwYWRkaW5nOjlweCAxMnB4O2ZvbnQtc2l6ZToxMi41cHg7Y29sb3I6dmFyKC0tbXV0ZWQpO21hcmdpbjo4cHggMH0KLmJveHtkaXNwbGF5OmZsZXg7Z2FwOjlweDthbGlnbi1pdGVtczpmbGV4LXN0YXJ0O2JvcmRlci1yYWRpdXM6MTJweDtwYWRkaW5nOjEwcHggMTJweDtmb250LXNpemU6MTNweDttYXJnaW4tdG9wOjEwcHh9Ci5ib3gub2t7YmFja2dyb3VuZDp2YXIoLS1vay1zb2Z0KTtjb2xvcjp2YXIoLS1vayl9LmJveC5iYWR7YmFja2dyb3VuZDp2YXIoLS1iYWQtc29mdCk7Y29sb3I6dmFyKC0tYmFkKX0KLnR7d2lkdGg6MTAwJTtib3JkZXItY29sbGFwc2U6Y29sbGFwc2U7Zm9udC1zaXplOjEyLjVweDttYXJnaW4tdG9wOjZweDtiYWNrZ3JvdW5kOiNmZmY7Ym9yZGVyOjFweCBzb2xpZCB2YXIoLS1saW5lKTtib3JkZXItcmFkaXVzOjEwcHg7b3ZlcmZsb3c6aGlkZGVufQoudCB0aHtiYWNrZ3JvdW5kOiNmNWY3ZmI7dGV4dC1hbGlnbjpsZWZ0O2ZvbnQtd2VpZ2h0OjcwMDtjb2xvcjp2YXIoLS1tdXRlZCk7cGFkZGluZzo3cHggMTBweH0udCB0ZHtwYWRkaW5nOjdweCAxMHB4O2JvcmRlci10b3A6MXB4IHNvbGlkICNlZWYxZjY7Zm9udC12YXJpYW50LW51bWVyaWM6dGFidWxhci1udW1zfQoucnt0ZXh0LWFsaWduOnJpZ2h0fS5iYWR7Y29sb3I6dmFyKC0tYmFkKX0udG90IHRke2ZvbnQtd2VpZ2h0OjcwMH0KLnRpY2t7ZGlzcGxheTpmbGV4O2dhcDoxMHB4O2FsaWduLWl0ZW1zOmZsZXgtc3RhcnQ7bWFyZ2luLXRvcDoxMHB4O3BhZGRpbmc6MTFweCAxMnB4O2JvcmRlci1yYWRpdXM6MTJweDtiYWNrZ3JvdW5kOiNmZmY4ZWI7Ym9yZGVyOjFweCBzb2xpZCAjZjZkY2E2O2N1cnNvcjpwb2ludGVyO2ZvbnQtc2l6ZToxM3B4fQoudGljayBpbnB1dHt3aWR0aDoxOHB4O2hlaWdodDoxOHB4O21hcmdpbi10b3A6MXB4O2FjY2VudC1jb2xvcjp2YXIoLS1icmFuZC0yKTtmbGV4Om5vbmV9Ci5mLWZvb3R7ZGlzcGxheTpmbGV4O2dhcDo4cHg7anVzdGlmeS1jb250ZW50OmZsZXgtZW5kO21hcmdpbi10b3A6MTRweH0KLmVtcHR5e3RleHQtYWxpZ246Y2VudGVyO2NvbG9yOnZhcigtLWZhaW50KTtwYWRkaW5nOjQwcHggMH0KLnJ1bGV7bWFyZ2luLXRvcDoyMnB4O2ZvbnQtc2l6ZToxMnB4O2NvbG9yOnZhcigtLWZhaW50KX0KPC9zdHlsZT4KPC9oZWFkPgo8Ym9keT4KPGhlYWRlciBjbGFzcz0idG9wIj48ZGl2IGNsYXNzPSJ0b3AtaW4iPjxkaXYgY2xhc3M9ImxvZ28iPkdNSzwvZGl2PjxkaXY+PGRpdiBjbGFzcz0iYnQiPkdNSyA8c3Bhbj5Cb251cyBTdHJpcHBpbmc8L3NwYW4+PC9kaXY+PGRpdiBjbGFzcz0iYnMiPlNlY3Rpb24gOTQoOCkgwrcgbm90aW9uYWwgJmFtcDsgcmVhbGlzZWQgaW4sIHNhbWUgZmlsZXMgb3V0PC9kaXY+PC9kaXY+CiAgPHNwYW4gY2xhc3M9InNwIj48L3NwYW4+PGJ1dHRvbiBjbGFzcz0iYnRuIGhpZGRlbiIgaWQ9ImRsQWxsIiBkYXRhLWFjdD0iZGxhbGwiPjxzcGFuIGRhdGEtaWM9ImRsIiBkYXRhLXM9IjE1Ij48L3NwYW4+IERvd25sb2FkIGFsbDwvYnV0dG9uPjxidXR0b24gY2xhc3M9ImJ0biIgZGF0YS1hY3Q9ImNsZWFyIj5DbGVhcjwvYnV0dG9uPjwvZGl2PjwvaGVhZGVyPgo8bWFpbiBjbGFzcz0icGFnZSI+CiAgPGgxPkJvbnVzIHN0cmlwcGluZzwvaDE+CiAgPHAgY2xhc3M9ImxlYWQiPkRyb3AgdGhlIHNvZnR3YXJlJ3MgPGI+Tm90aW9uYWwgR2Fpbkxvc3M8L2I+IGFuZCA8Yj5TY3JpcCBXaXNlIEdhaW5Mb3NzPC9iPiAueG1sIGZvciBvbmUgb3IgbW9yZSBmdW5kcy4gRm9yIGVhY2ggYm9udXMgbG90LCB0eXBlIHRoZSByZWNvcmQgZGF0ZSBhbmQgdGljayB0aGUgc3RvY2tzIHRvIGFwcGx5LiBZb3UgZ2V0IHRoZSBzYW1lIHR3byBmaWxlcyBiYWNrIOKAlCBzYW1lIGxheW91dCwgc2FtZSBjb2x1bW5zIOKAlCB3aXRoIHRoZSBlZmZlY3Qgd3JpdHRlbiBpbi48L3A+CiAgPGRpdiBjbGFzcz0iZHJvcCI+PGRpdiBjbGFzcz0iZC1pYyI+PHNwYW4gZGF0YS1pYz0idXAiIGRhdGEtcz0iMjQiPjwvc3Bhbj48L2Rpdj48ZGl2IHN0eWxlPSJmbGV4OjEiPjxiPkRyb3AgdGhlIC54bWwgZmlsZXMgaGVyZTwvYj48ZGl2IGNsYXNzPSJtdXRlZCBzbSI+Qm90aCBmaWxlcyBvZiBhIGZ1bmQgYXJlIG1hdGNoZWQgYnkgdGhlaXIgSW52ZXN0b3IgSUQuIE5vdGhpbmcgbGVhdmVzIHRoaXMgY29tcHV0ZXIuPC9kaXY+PC9kaXY+PGJ1dHRvbiBjbGFzcz0iYnRuIHByaW1hcnkiIGRhdGEtYWN0PSJwaWNrIj48c3BhbiBkYXRhLWljPSJ1cCIgZGF0YS1zPSIxNSI+PC9zcGFuPiBQaWNrIGZpbGVzPC9idXR0b24+PC9kaXY+CiAgPGlucHV0IHR5cGU9ImZpbGUiIGlkPSJmaWxlIiBjbGFzcz0iaGlkZGVuIiBhY2NlcHQ9Ii54bWwiIG11bHRpcGxlPgogIDxkaXYgaWQ9ImVycnMiPjwvZGl2PgogIDxkaXYgaWQ9ImZ1bmRzIj48L2Rpdj4KICA8ZGl2IGNsYXNzPSJlbXB0eSIgaWQ9ImVtcHR5Ij5ObyBmaWxlcyB5ZXQuPC9kaXY+CiAgPGRpdiBjbGFzcz0icnVsZSI+UnVsZSB1c2VkOiBvcmlnaW5hbCBzaGFyZXMgYm91Z2h0IGluIHRoZSAzIG1vbnRocyBiZWZvcmUgdGhlIHJlY29yZCBkYXRlIGFuZCBzb2xkIGF0IGEgbG9zcyB3aXRoaW4gOSBtb250aHMgYWZ0ZXIgaXQsIHdoaWxlIGJvbnVzIHNoYXJlcyBvZiB0aGF0IGFsbG90bWVudCBhcmUgc3RpbGwgaGVsZCDihpIgdGhlIHJlYWxpc2VkIGxvc3Mgcm93cyAoc2hvcnQgdGVybSwgbG9uZyB0ZXJtLCBMVENHIHRheGFibGUsIGdhaW4vbG9zcykgYmVjb21lIDAsIGFuZCB0aGUgbG9zcyBpcyBhZGRlZCB0byB0aGUgcHVyY2hhc2UgYW1vdW50IG9mIHRoZSBib251cyBzaGFyZXMgaGVsZCBvbiB0aGUgc2FsZSBkYXRlLCBwcm8gcmF0YSBieSBxdWFudGl0eTsgdGhlaXIgcHVyY2hhc2UgcmF0ZSBhbmQgZ2FpbiBjaGFuZ2Ugd2l0aCBpdC4gQSBib251cyBsb3QgaXMgYSBsb3Qgd2l0aCBwdXJjaGFzZSByYXRlIDAuIFRoZSBUT1RBTCByb3cgaXMgd29ya2VkIG91dCBhZ2Fpbi48L2Rpdj4KPC9tYWluPgo8c2NyaXB0PgondXNlIHN0cmljdCc7Ci8qIEdNSyBCb251cyBTdHJpcHBpbmcg4oCUIHNlY3Rpb24gOTQoOCkKICAgSW46IHRoZSBzb2Z0d2FyZSdzIE5vdGlvbmFsIEdhaW5Mb3NzIGFuZCBTY3JpcCBXaXNlIEdhaW5Mb3NzIC54bWwgKEV4Y2VsIDIwMDMgWE1MKSwgb25lIG9yIG1vcmUgZnVuZHMuCiAgIE91dDogdGhlIHNhbWUgdHdvIGZpbGVzLCBzYW1lIGxheW91dCwgd2l0aCB0aGUgYm9udXMtc3RyaXBwaW5nIGVmZmVjdCB3cml0dGVuIGludG8gdGhlIGNlbGxzOgogICAgIMK3IHJlYWxpc2VkIGxvc3Mgcm93cyBvZiBvcmlnaW5hbCBzaGFyZXMgYm91Z2h0IGluIHRoZSAzIG1vbnRocyBiZWZvcmUgdGhlIHJlY29yZCBkYXRlIGFuZCBzb2xkIHdpdGhpbiA5IG1vbnRocyBhZnRlciBpdCDihpIgMAogICAgIMK3IHRoYXQgbG9zcyBhZGRlZCB0byB0aGUgcHVyY2hhc2UgYW1vdW50IG9mIHRoZSBib251cyBzaGFyZXMgc3RpbGwgaGVsZCBvbiB0aGUgc2FsZSBkYXRlICh0aGVpciBnYWluIGdvZXMgZG93biBieSB0aGUgc2FtZSBhbW91bnQpCiAgIEEgYm9udXMgbG90IGlzIGEgbG90IHdpdGggcHVyY2hhc2UgcmF0ZSAwIGFuZCBhbW91bnQgMCAoaXRzIHB1cmNoYXNlIGRhdGUgPSBhbGxvdG1lbnQgZGF0ZSkuICovCmNvbnN0ICQgPSBzID0+IGRvY3VtZW50LnF1ZXJ5U2VsZWN0b3Iocyk7CmNvbnN0IGVzYyA9IHMgPT4gU3RyaW5nKHMgPz8gJycpLnJlcGxhY2UoL1smPD4iJ10vZywgYyA9PiAoeyAnJic6ICcmYW1wOycsICc8JzogJyZsdDsnLCAnPic6ICcmZ3Q7JywgJyInOiAnJnF1b3Q7JywgIiciOiAnJiMzOTsnIH1bY10pKTsKY29uc3QgdW5lc2MgPSBzID0+IFN0cmluZyhzKS5yZXBsYWNlKC8mbHQ7L2csICc8JykucmVwbGFjZSgvJmd0Oy9nLCAnPicpLnJlcGxhY2UoLyZxdW90Oy9nLCAnIicpLnJlcGxhY2UoLyYjMzk7fCZhcG9zOy9nLCAiJyIpLnJlcGxhY2UoLyZhbXA7L2csICcmJyk7CmNvbnN0IHhlc2MgPSBzID0+IFN0cmluZyhzKS5yZXBsYWNlKC8mL2csICcmYW1wOycpLnJlcGxhY2UoLzwvZywgJyZsdDsnKS5yZXBsYWNlKC8+L2csICcmZ3Q7Jyk7CmNvbnN0IG51bSA9IHYgPT4geyBjb25zdCBuID0gTnVtYmVyKFN0cmluZyh2ID8/ICcnKS5yZXBsYWNlKC9bLFxzXS9nLCAnJykpOyByZXR1cm4gaXNGaW5pdGUobikgPyBuIDogMDsgfTsKY29uc3QgcjIgPSB2ID0+IE1hdGgucm91bmQodiAqIDEwMCkgLyAxMDA7CmNvbnN0IGlzbyA9ICh5LCBtLCBkKSA9PiBgJHt5fS0ke1N0cmluZyhtKS5wYWRTdGFydCgyLCAnMCcpfS0ke1N0cmluZyhkKS5wYWRTdGFydCgyLCAnMCcpfWA7CmNvbnN0IGRteVRvSXNvID0gcyA9PiB7IGNvbnN0IG0gPSBTdHJpbmcocyB8fCAnJykudHJpbSgpLm1hdGNoKC9eKFxkezEsMn0pW1wvLi1dKFxkezEsMn0pW1wvLi1dKFxkezR9KSQvKTsgcmV0dXJuIG0gPyBpc28obVszXSwgbVsyXSwgbVsxXSkgOiAnJzsgfTsKY29uc3QgZm10RCA9IHMgPT4gcyA/IHMuc3BsaXQoJy0nKS5yZXZlcnNlKCkuam9pbignLScpIDogJyc7CmNvbnN0IGZtdE4gPSAodiwgZCA9IDIpID0+IE51bWJlcih2IHx8IDApLnRvTG9jYWxlU3RyaW5nKCdlbi1JTicsIHsgbWluaW11bUZyYWN0aW9uRGlnaXRzOiBkLCBtYXhpbXVtRnJhY3Rpb25EaWdpdHM6IGQgfSk7CmZ1bmN0aW9uIGFkZE1vbnRocyhpc29ELCBuKSB7IGNvbnN0IFt5LCBtLCBkXSA9IGlzb0Quc3BsaXQoJy0nKS5tYXAoTnVtYmVyKTsgY29uc3QgdCA9IG5ldyBEYXRlKERhdGUuVVRDKHksIG0gLSAxICsgbiwgMSkpOyBjb25zdCBsYXN0ID0gbmV3IERhdGUoRGF0ZS5VVEModC5nZXRVVENGdWxsWWVhcigpLCB0LmdldFVUQ01vbnRoKCkgKyAxLCAwKSkuZ2V0VVRDRGF0ZSgpOyByZXR1cm4gaXNvKHQuZ2V0VVRDRnVsbFllYXIoKSwgdC5nZXRVVENNb250aCgpICsgMSwgTWF0aC5taW4oZCwgbGFzdCkpOyB9CmNvbnN0IEJFRk9SRSA9IDMsIEFGVEVSID0gOTsKY29uc3Qgd2luID0gcmQgPT4gKHsgYnV5RnJvbTogYWRkTW9udGhzKHJkLCAtQkVGT1JFKSwgc2FsZVRvOiBhZGRNb250aHMocmQsIEFGVEVSKSB9KTsKY29uc3QgcXVhbGlmaWVzID0gKGIsIHMsIHJkKSA9PiB7IGNvbnN0IHcgPSB3aW4ocmQpOyByZXR1cm4gISFiICYmICEhcyAmJiBiID49IHcuYnV5RnJvbSAmJiBiIDwgcmQgJiYgcyA+PSByZCAmJiBzIDw9IHcuc2FsZVRvOyB9Owpjb25zdCBsc0dldCA9IChrLCBkKSA9PiB7IHRyeSB7IGNvbnN0IHYgPSBsb2NhbFN0b3JhZ2UuZ2V0SXRlbShrKTsgcmV0dXJuIHYgPT09IG51bGwgPyBkIDogSlNPTi5wYXJzZSh2KTsgfSBjYXRjaCAoZSkgeyByZXR1cm4gZDsgfSB9Owpjb25zdCBsc1NldCA9IChrLCB2KSA9PiB7IHRyeSB7IGxvY2FsU3RvcmFnZS5zZXRJdGVtKGssIEpTT04uc3RyaW5naWZ5KHYpKTsgfSBjYXRjaCAoZSkge30gfTsKCi8qIC0tLS0tLS0tLS0gcmVhZGluZyB0aGUgc29mdHdhcmUgZmlsZSwga2VlcGluZyBldmVyeSBieXRlIHNvIGl0IGNhbiBiZSB3cml0dGVuIGJhY2sgdW5jaGFuZ2VkIC0tLS0tLS0tLS0gKi8KZnVuY3Rpb24gcmVhZEZpbGUodGV4dCwgZmlsZU5hbWUpIHsKICBpZiAoIS91cm46c2NoZW1hcy1taWNyb3NvZnQtY29tOm9mZmljZTpzcHJlYWRzaGVldC8udGVzdCh0ZXh0KSkgdGhyb3cgbmV3IEVycm9yKGAke2ZpbGVOYW1lfTogbm90IHRoZSBzb2Z0d2FyZSdzIEV4Y2VsLVhNTCBleHBvcnRgKTsKICBjb25zdCByb3dzID0gW107IGNvbnN0IHJvd1JlID0gLzxSb3dcYltePl0qPltcc1xTXSo/PFwvUm93Pi9nOyBsZXQgbTsKICB3aGlsZSAoKG0gPSByb3dSZS5leGVjKHRleHQpKSkgewogICAgY29uc3QgY2VsbHMgPSBbXSwgY1JlID0gLzxDZWxsXGJbXj5dKlwvPnw8Q2VsbFxiW14+XSo+W1xzXFNdKj88XC9DZWxsPi9nOyBsZXQgYzsKICAgIHdoaWxlICgoYyA9IGNSZS5leGVjKG1bMF0pKSkgeyBjb25zdCBkID0gLzxEYXRhXGJbXj5dKj4oW1xzXFNdKj8pPFwvRGF0YT4vLmV4ZWMoY1swXSk7IGNlbGxzLnB1c2goeyBhdDogbS5pbmRleCArIGMuaW5kZXgsIHJhdzogY1swXSwgdjogZCA/IHVuZXNjKGRbMV0ucmVwbGFjZSgvPFtePl0rPi9nLCAnJykpLnRyaW0oKSA6ICcnIH0pOyB9CiAgICByb3dzLnB1c2goY2VsbHMpOwogIH0KICBsZXQgaW52ZXN0b3IgPSAnJywgaW52TmFtZSA9ICcnLCByZXBvcnQgPSAnJywgaGkgPSAtMTsKICByb3dzLmZvckVhY2goKHIsIGkpID0+IHsgY29uc3QgYSA9IChyWzBdICYmIHJbMF0udikgfHwgJyc7IGxldCB4OwogICAgaWYgKCh4ID0gYS5tYXRjaCgvXkludmVzdG9yIElEXHMqOlxzKiguKykkL2kpKSkgaW52ZXN0b3IgPSB4WzFdLnRyaW0oKS50b1VwcGVyQ2FzZSgpOwogICAgZWxzZSBpZiAoKHggPSBhLm1hdGNoKC9eSW52ZXN0b3IgTmFtZVxzKjpccyooLispJC9pKSkpIGludk5hbWUgPSB4WzFdLnRyaW0oKTsKICAgIGVsc2UgaWYgKCh4ID0gYS5tYXRjaCgvXlJlcG9ydE5hbWVccyo6XHMqKC4rKSQvaSkpKSByZXBvcnQgPSB4WzFdLnRyaW0oKTsKICAgIGlmIChoaSA8IDAgJiYgci5zb21lKHogPT4gL15pc2luIG5vJC9pLnRlc3Qoei52KSkpIGhpID0gaTsgfSk7CiAgY29uc3Qga2luZCA9IC9ub3Rpb25hbC9pLnRlc3QocmVwb3J0KSA/ICdVJyA6IC9zY3JpcFxzKndpc2UvaS50ZXN0KHJlcG9ydCkgPyAnUicgOiAnJzsKICBpZiAoIWtpbmQpIHRocm93IG5ldyBFcnJvcihgJHtmaWxlTmFtZX06IHJlcG9ydCAiJHtyZXBvcnQgfHwgJz8nfSIgaXMgbmVpdGhlciBOb3Rpb25hbCBHYWluTG9zcyBub3IgU2NyaXAgV2lzZSBHYWluTG9zc2ApOwogIGlmIChoaSA8IDApIHRocm93IG5ldyBFcnJvcihgJHtmaWxlTmFtZX06IGhlYWRlciByb3cgKElTSU4gTm8g4oCmKSBub3QgZm91bmRgKTsKICBjb25zdCBjb2wgPSB7fTsgcm93c1toaV0uZm9yRWFjaCgoeiwgaSkgPT4geyBjb25zdCBrID0gei52LnRvTG93ZXJDYXNlKCkucmVwbGFjZSgvXHMrL2csICcgJyk7IGlmICghKGsgaW4gY29sKSkgY29sW2tdID0gaTsgfSk7CiAgY29uc3QgbmVlZCA9IGtpbmQgPT09ICdVJyA/IFsnaXNpbiBubycsICdxdWFudGl0eScsICdwdXJjaGFzZSBkYXRlJywgJ3B1cmNoYXNlIHJhdGUnLCAnYW1vdW50JywgJ3N0IGFmdGVyIDAxLzA0LzIwMTcnLCAnbHRjZyB0YXhhYmxlJ10KICAgIDogWydpc2luIG5vJywgJ2J1eSBkYXRlJywgJ2J1eSBxdHknLCAnYnV5IHJhdGUnLCAnYnV5IGFtdCcsICdzZWxsIGRhdGUnLCAnc2VsbCBxdHknLCAnc2hvcnQgdGVybSBnYWluL2xvc3MnLCAnbHRjZyB0YXhhYmxlJ107CiAgY29uc3QgbWlzcyA9IG5lZWQuZmlsdGVyKGsgPT4gIShrIGluIGNvbCkpOyBpZiAobWlzcy5sZW5ndGgpIHRocm93IG5ldyBFcnJvcihgJHtmaWxlTmFtZX06IGNvbHVtbihzKSBtaXNzaW5nOiAke21pc3Muam9pbignLCAnKX1gKTsKICBjb25zdCBkYXRhID0gW10sIHRvdGFscyA9IFtdOwogIHJvd3MuZm9yRWFjaCgociwgaSkgPT4gewogICAgaWYgKGkgPD0gaGkgfHwgIXIubGVuZ3RoKSByZXR1cm47CiAgICBpZiAoL15TWVNcKC9pLnRlc3QoclswXS52KSkgewogICAgICBjb25zdCBnID0gayA9PiAocltjb2xba11dIHx8IHt9KS52ID8/ICcnLCBuID0gayA9PiBudW0oZyhrKSk7CiAgICAgIGRhdGEucHVzaChraW5kID09PSAnVScKICAgICAgICA/IHsgY2VsbHM6IHIsIGlzaW46IGcoJ2lzaW4gbm8nKS50b1VwcGVyQ2FzZSgpLCBuYW1lOiBnKCdzY3JpcCBuYW1lJyksIHF0eTogbigncXVhbnRpdHknKSwgYmRhdGU6IGRteVRvSXNvKGcoJ3B1cmNoYXNlIGRhdGUnKSksIGJyYXRlOiBuKCdwdXJjaGFzZSByYXRlJyksIGJhbXQ6IG4oJ2Ftb3VudCcpLCBzdDogbignc3QgYWZ0ZXIgMDEvMDQvMjAxNycpLCBsdDogbignbHRjZyB0YXhhYmxlJykgfQogICAgICAgIDogeyBjZWxsczogciwgaXNpbjogZygnaXNpbiBubycpLnRvVXBwZXJDYXNlKCksIG5hbWU6IGcoJ3NjcmlwIG5hbWUnKSwgYnF0eTogbignYnV5IHF0eScpLCBiZGF0ZTogZG15VG9Jc28oZygnYnV5IGRhdGUnKSksIGJyYXRlOiBuKCdidXkgcmF0ZScpLCBiYW10OiBuKCdidXkgYW10JyksIHNkYXRlOiBkbXlUb0lzbyhnKCdzZWxsIGRhdGUnKSksIHNxdHk6IG4oJ3NlbGwgcXR5JyksIHN0OiBuKCdzaG9ydCB0ZXJtIGdhaW4vbG9zcycpLCBsdDogbignbHRjZyB0YXhhYmxlJykgfSk7CiAgICB9IGVsc2UgaWYgKHIuc29tZSh6ID0+IC9eVE9UQUxccyo6L2kudGVzdCh6LnYpKSkgdG90YWxzLnB1c2gocik7CiAgfSk7CiAgcmV0dXJuIHsgdGV4dCwgZmlsZU5hbWUsIGtpbmQsIGludmVzdG9yLCBpbnZOYW1lLCByZXBvcnQsIGNvbCwgZGF0YSwgdG90YWxzIH07Cn0KCi8qIC0tLS0tLS0tLS0gdGhlIHJ1bGUgLS0tLS0tLS0tLSAqLwpjb25zdCBpc0JvbnVzID0geCA9PiAoeC5xdHkgfHwgeC5icXR5KSA+IDAgJiYgIXguYnJhdGUgJiYgIXguYmFtdDsKZnVuY3Rpb24gYm9udXNMb3RzKFUpIHsgY29uc3QgbSA9IG5ldyBNYXAoKTsgVS5kYXRhLmZvckVhY2goeCA9PiB7IGlmICghaXNCb251cyh4KSB8fCAheC5iZGF0ZSkgcmV0dXJuOyBjb25zdCBrID0geC5pc2luICsgJ18nICsgeC5iZGF0ZTsgY29uc3QgbyA9IG0uZ2V0KGspIHx8IHsga2V5OiBrLCBpc2luOiB4LmlzaW4sIG5hbWU6IHgubmFtZSwgbG90OiB4LmJkYXRlLCBxdHk6IDAgfTsgby5xdHkgKz0geC5xdHk7IG0uc2V0KGssIG8pOyB9KTsgcmV0dXJuIFsuLi5tLnZhbHVlcygpXTsgfQpjb25zdCBsb3NzID0geCA9PiAtKCh4LnN0IHx8IDApICsgKHgubHQgfHwgMCkpOwovLyBjYXNlcyBmb3Igb25lIGZ1bmQ6IGJvbnVzIGxvdHMgd2hvc2Ugc3RvY2sgYWxzbyBoYXMgYSBsb3NzLW1ha2luZyBzYWxlIG5lYXIgdGhlIGJvbnVzCmZ1bmN0aW9uIGNhc2VzKEYpIHsKICBpZiAoIUYuVSB8fCAhRi5SKSByZXR1cm4gW107CiAgcmV0dXJuIGJvbnVzTG90cyhGLlUpLm1hcChiID0+IHsKICAgIGNvbnN0IG5lYXIgPSBGLlIuZGF0YS5maWx0ZXIoeCA9PiB4LmlzaW4gPT09IGIuaXNpbiAmJiAhaXNCb251cyh4KSAmJiBsb3NzKHgpID4gMCAmJiB4LmJkYXRlICYmIHguYmRhdGUgPD0gYi5sb3QgJiYgeC5zZGF0ZSA+PSBhZGRNb250aHMoYi5sb3QsIC0xKSAmJiB4LnNkYXRlIDw9IGFkZE1vbnRocyhiLmxvdCwgMTApKTsKICAgIGNvbnN0IHJkID0gKEYucmRbYi5rZXldID8/IGxzR2V0KCdnbWstYnMtcmQnLCB7fSlbYi5rZXldKSB8fCAnJzsKICAgIGNvbnN0IHNhbGVzID0gcmQgPyBGLlIuZGF0YS5maWx0ZXIoeCA9PiB4LmlzaW4gPT09IGIuaXNpbiAmJiAhaXNCb251cyh4KSAmJiBsb3NzKHgpID4gMCAmJiBxdWFsaWZpZXMoeC5iZGF0ZSwgeC5zZGF0ZSwgcmQpKSA6IFtdOwogICAgcmV0dXJuIHsgLi4uYiwgbmVhcjogbmVhci5sZW5ndGgsIHJkLCBzYWxlcywgdG90YWw6IHNhbGVzLnJlZHVjZSgoYSwgeCkgPT4gYSArIHIyKGxvc3MoeCkpLCAwKSwgb246ICEhRi5vbltiLmtleV0gfTsKICB9KTsKfQovLyB3b3JrcyBvdXQgZXZlcnkgY2VsbCB0byBjaGFuZ2U7IG5vdGhpbmcgaXMgd3JpdHRlbiBpbnRvIEYgaXRzZWxmCmZ1bmN0aW9uIHBsYW4oRikgewogIGNvbnN0IGNzID0gY2FzZXMoRikuZmlsdGVyKGMgPT4gYy5vbiAmJiBjLnJkICYmIGMuc2FsZXMubGVuZ3RoKSwgb3V0ID0geyBVOiBuZXcgTWFwKCksIFI6IG5ldyBNYXAoKSwgbG9nOiBbXSB9OwogIGNvbnN0IGN1ciA9IG5ldyBNYXAoKTsgY29uc3QgZ2V0ID0gKHcsIHgpID0+IHsgaWYgKCFjdXIuaGFzKHgpKSBjdXIuc2V0KHgsIHsgdywgeCwgYmFtdDogeC5iYW10LCBzdDogeC5zdCwgbHQ6IHgubHQsIHplcm86IGZhbHNlIH0pOyByZXR1cm4gY3VyLmdldCh4KTsgfTsKICBjcy5mb3JFYWNoKGMgPT4gewogICAgY29uc3QgZSA9IHsgbmFtZTogYy5uYW1lLCBpc2luOiBjLmlzaW4sIHJkOiBjLnJkLCBpZ25vcmVkOiAwLCByb3dzOiAwLCBsb3RzOiBbXSwgc2tpcHBlZDogMCB9OwogICAgYy5zYWxlcy5mb3JFYWNoKHggPT4gewogICAgICBjb25zdCBoZWxkID0gWy4uLkYuVS5kYXRhLmZpbHRlcih5ID0+IHkuaXNpbiA9PT0gYy5pc2luICYmIGlzQm9udXMoeSkgJiYgeS5iZGF0ZSA9PT0gYy5sb3QpLm1hcCh5ID0+IFsnVScsIHldKSwKICAgICAgICAgICAgICAgICAgICAuLi5GLlIuZGF0YS5maWx0ZXIoeSA9PiB5LmlzaW4gPT09IGMuaXNpbiAmJiBpc0JvbnVzKHkpICYmIHkuYmRhdGUgPT09IGMubG90ICYmIHkuc2RhdGUgPiB4LnNkYXRlKS5tYXAoeSA9PiBbJ1InLCB5XSldOwogICAgICBjb25zdCBocSA9IGhlbGQucmVkdWNlKChhLCBbLCB5XSkgPT4gYSArICh5LnF0eSB8fCB5LmJxdHkpLCAwKTsKICAgICAgaWYgKCEoaHEgPiAwKSkgeyBlLnNraXBwZWQrKzsgcmV0dXJuOyB9CiAgICAgIGNvbnN0IEwgPSByMihsb3NzKHgpKTsgZ2V0KCdSJywgeCkuemVybyA9IHRydWU7IGUuaWdub3JlZCA9IHIyKGUuaWdub3JlZCArIEwpOyBlLnJvd3MrKzsKICAgICAgbGV0IGxlZnQgPSBMOwogICAgICBoZWxkLmZvckVhY2goKFt3LCB5XSwgaykgPT4geyBjb25zdCBwYXJ0ID0gayA9PT0gaGVsZC5sZW5ndGggLSAxID8gbGVmdCA6IHIyKEwgKiAoeS5xdHkgfHwgeS5icXR5KSAvIGhxKTsgbGVmdCA9IHIyKGxlZnQgLSBwYXJ0KTsgY29uc3QgcyA9IGdldCh3LCB5KTsgcy5hZGQgPSByMigocy5hZGQgfHwgMCkgKyBwYXJ0KTsgfSk7CiAgICB9KTsKICAgIG91dC5sb2cucHVzaChlKTsKICB9KTsKICBjdXIuZm9yRWFjaChzID0+IHsKICAgIGNvbnN0IHsgdywgeCB9ID0gczsKICAgIGlmIChzLnplcm8pIHsgb3V0LlIuc2V0KHgsIHsgemVybzogdHJ1ZSB9KTsgcmV0dXJuOyB9CiAgICBpZiAoIXMuYWRkKSByZXR1cm47CiAgICBjb25zdCBxID0geC5xdHkgfHwgeC5icXR5LCBuYiA9IHIyKHguYmFtdCArIHMuYWRkKTsKICAgIGNvbnN0IGx0ID0geC5sdCA/IHRydWUgOiB4LnN0ID8gZmFsc2UgOiAoRGF0ZS5wYXJzZSh3ID09PSAnVScgPyBuZXcgRGF0ZSgpLnRvSVNPU3RyaW5nKCkuc2xpY2UoMCwgMTApIDogeC5zZGF0ZSkgLSBEYXRlLnBhcnNlKHguYmRhdGUpKSAvIDg2NGU1ID4gMzY1OwogICAgb3V0W3ddLnNldCh4LCB7IGJhbXQ6IG5iLCBicmF0ZTogbmIgLyBxLCBvbGRSYXRlOiB4LmJyYXRlLCBkU3Q6IGx0ID8gMCA6IC1zLmFkZCwgZEx0OiBsdCA/IC1zLmFkZCA6IDAsIGFkZDogcy5hZGQgfSk7CiAgICBvdXQubG9nLmZvckVhY2goZSA9PiB7IGlmIChlLmlzaW4gPT09IHguaXNpbikgZS5sb3RzLnB1c2goeyB3LCBxdHk6IHEsIGFkZDogcy5hZGQgfSk7IH0pOwogIH0pOwogIHJldHVybiBvdXQ7Cn0KCi8qIC0tLS0tLS0tLS0gd3JpdGluZyB0aGUgZmlsZSBiYWNrLCBzYW1lIGxheW91dCAtLS0tLS0tLS0tICovCmNvbnN0IG5PdXQgPSB2ID0+IHsgY29uc3QgdCA9IE1hdGgucm91bmQodiAqIDFlNCkgLyAxZTQ7IHJldHVybiBPYmplY3QuaXModCwgLTApID8gJzAnIDogU3RyaW5nKHQpOyB9OwpmdW5jdGlvbiBzZXRDZWxsKGVkaXRzLCBjZWxsLCB2KSB7IGlmIChjZWxsKSBlZGl0cy5wdXNoKHsgYXQ6IGNlbGwuYXQsIHJhdzogY2VsbC5yYXcsIHZhbDogdiB9KTsgfQpmdW5jdGlvbiB3cml0ZUJhY2soZmlsZSwgY2hhbmdlcykgewogIGNvbnN0IGMgPSBmaWxlLmNvbCwgZWRpdHMgPSBbXSwgdmFsID0gbmV3IE1hcCgpOyAgIC8vIHZhbDogY2VsbCDihpIgbmV3IG51bWJlciAoZm9yIHRoZSB0b3RhbHMpCiAgY29uc3QgcHV0ID0gKHJvdywgaywgdikgPT4geyBjb25zdCBjZWxsID0gcm93LmNlbGxzW2Nba11dOyBpZiAoIWNlbGwpIHJldHVybjsgc2V0Q2VsbChlZGl0cywgY2VsbCwgbk91dCh2KSk7IHZhbC5zZXQoY2VsbCwgdik7IH07CiAgY29uc3QgY3VyID0gKHJvdywgaykgPT4geyBjb25zdCBjZWxsID0gcm93LmNlbGxzW2Nba11dOyByZXR1cm4gY2VsbCA/ICh2YWwuaGFzKGNlbGwpID8gdmFsLmdldChjZWxsKSA6IG51bShjZWxsLnYpKSA6IDA7IH07CiAgY2hhbmdlcy5mb3JFYWNoKChjaCwgeCkgPT4gewogICAgaWYgKGZpbGUua2luZCA9PT0gJ1InICYmIGNoLnplcm8pIHsgWydzaG9ydCB0ZXJtIGdhaW4vbG9zcycsICdsb25nIHRlcm0gZ2Fpbi9sb3NzJywgJ2x0Y2cgdGF4YWJsZScsICdnYWluIGxvc3MnXS5mb3JFYWNoKGsgPT4gcHV0KHgsIGssIDApKTsgcmV0dXJuOyB9CiAgICBpZiAoZmlsZS5raW5kID09PSAnVScpIHsKICAgICAgcHV0KHgsICdwdXJjaGFzZSByYXRlJywgY2guYnJhdGUpOyBwdXQoeCwgJ2Ftb3VudCcsIGNoLmJhbXQpOwogICAgICBpZiAoY1snZmFpciBtYXJrZXQgdmFsdWUgKGZtdiknXSAhPT0gdW5kZWZpbmVkICYmIE1hdGguYWJzKGN1cih4LCAnZmFpciBtYXJrZXQgdmFsdWUgKGZtdiknKSAtIGNoLm9sZFJhdGUpIDwgMWUtOSkgcHV0KHgsICdmYWlyIG1hcmtldCB2YWx1ZSAoZm12KScsIGNoLmJyYXRlKTsKICAgICAgaWYgKGNoLmRTdCkgcHV0KHgsICdzdCBhZnRlciAwMS8wNC8yMDE3JywgY3VyKHgsICdzdCBhZnRlciAwMS8wNC8yMDE3JykgKyBjaC5kU3QpOwogICAgICBpZiAoY2guZEx0KSBbJ2xvbmcgdGVybSBnYWluL2xvc3MnLCAnbHRjZyBhZnRlciAwMS8wNC8yMDE3JywgJ2x0Y2cgdGF4YWJsZSddLmZvckVhY2goayA9PiB7IGlmIChjW2tdICE9PSB1bmRlZmluZWQpIHB1dCh4LCBrLCBjdXIoeCwgaykgKyBjaC5kTHQpOyB9KTsKICAgIH0gZWxzZSB7CiAgICAgIHB1dCh4LCAnYnV5IHJhdGUnLCBjaC5icmF0ZSk7IHB1dCh4LCAnYnV5IGFtdCcsIGNoLmJhbXQpOwogICAgICBpZiAoY2guZFN0KSBwdXQoeCwgJ3Nob3J0IHRlcm0gZ2Fpbi9sb3NzJywgY3VyKHgsICdzaG9ydCB0ZXJtIGdhaW4vbG9zcycpICsgY2guZFN0KTsKICAgICAgaWYgKGNoLmRMdCkgWydsb25nIHRlcm0gZ2Fpbi9sb3NzJywgJ2x0Y2cgdGF4YWJsZSddLmZvckVhY2goayA9PiB7IGlmIChjW2tdICE9PSB1bmRlZmluZWQpIHB1dCh4LCBrLCBjdXIoeCwgaykgKyBjaC5kTHQpOyB9KTsKICAgICAgaWYgKGNbJ2dhaW4gbG9zcyddICE9PSB1bmRlZmluZWQpIHB1dCh4LCAnZ2FpbiBsb3NzJywgY3VyKHgsICdnYWluIGxvc3MnKSArIGNoLmRTdCArIGNoLmRMdCk7CiAgICB9CiAgfSk7CiAgLy8gdGhlIFRPVEFMIHJvdyBpcyB0ZXh0ICgiVE9UQUwgOiAxLDIzNC41NiIpIOKAlCB3b3JrIGl0IG91dCBhZ2FpbiBmb3IgdGhlIGNvbHVtbnMgdGhhdCBjaGFuZ2VkCiAgZmlsZS50b3RhbHMuZm9yRWFjaCh0ciA9PiB0ci5mb3JFYWNoKChjZWxsLCBqKSA9PiB7CiAgICBjb25zdCBtID0gL15UT1RBTFxzKjpccyooLiopJC9pLmV4ZWMoY2VsbC52KTsgaWYgKCFtKSByZXR1cm47CiAgICBpZiAoIVsuLi52YWwua2V5cygpXS5zb21lKGsgPT4gZmlsZS5kYXRhLnNvbWUoeCA9PiB4LmNlbGxzW2pdID09PSBrKSkpIHJldHVybjsKICAgIGNvbnN0IHMgPSBmaWxlLmRhdGEucmVkdWNlKChhLCB4KSA9PiBhICsgKHguY2VsbHNbal0gPyAodmFsLmhhcyh4LmNlbGxzW2pdKSA/IHZhbC5nZXQoeC5jZWxsc1tqXSkgOiBudW0oeC5jZWxsc1tqXS52KSkgOiAwKSwgMCk7CiAgICBjb25zdCBkZWMgPSBtWzFdLmluY2x1ZGVzKCcuJykgPyAyIDogMDsKICAgIHNldENlbGwoZWRpdHMsIGNlbGwsICdUT1RBTCA6ICcgKyBzLnRvTG9jYWxlU3RyaW5nKCdlbi1VUycsIHsgbWluaW11bUZyYWN0aW9uRGlnaXRzOiBkZWMsIG1heGltdW1GcmFjdGlvbkRpZ2l0czogZGVjIH0pKTsKICB9KSk7CiAgbGV0IHQgPSBmaWxlLnRleHQ7CiAgZWRpdHMuc29ydCgoYSwgYikgPT4gYi5hdCAtIGEuYXQpLmZvckVhY2goZSA9PiB7CiAgICBjb25zdCBuciA9IGUucmF3LnJlcGxhY2UoLyg8RGF0YVxiW14+XSo+KVtcc1xTXSo/KDxcL0RhdGE+KS8sIChtLCBhLCBiKSA9PiBhICsgeGVzYyhlLnZhbCkgKyBiKTsKICAgIHQgPSB0LnNsaWNlKDAsIGUuYXQpICsgbnIgKyB0LnNsaWNlKGUuYXQgKyBlLnJhdy5sZW5ndGgpOwogIH0pOwogIHJldHVybiB7IHRleHQ6IHQsIG46IGVkaXRzLmxlbmd0aCB9Owp9CgovKiAtLS0tLS0tLS0tIHNjcmVlbiAtLS0tLS0tLS0tICovCmNvbnN0IFMgPSB7IGZ1bmRzOiBuZXcgTWFwKCksIGVycjogW10gfTsgICAvLyBpbnZlc3RvciDihpIgeyBpZCwgbmFtZSwgVSwgUiwgcmQ6e30sIG9uOnt9IH0KZnVuY3Rpb24gZnVuZChpZCwgbmFtZSkgeyBpZiAoIVMuZnVuZHMuaGFzKGlkKSkgUy5mdW5kcy5zZXQoaWQsIHsgaWQsIG5hbWUsIFU6IG51bGwsIFI6IG51bGwsIHJkOiB7fSwgb246IHt9IH0pOyBjb25zdCBmID0gUy5mdW5kcy5nZXQoaWQpOyBpZiAobmFtZSAmJiAhZi5uYW1lKSBmLm5hbWUgPSBuYW1lOyByZXR1cm4gZjsgfQphc3luYyBmdW5jdGlvbiBhZGRGaWxlcyhsaXN0KSB7CiAgUy5lcnIgPSBbXTsKICBmb3IgKGNvbnN0IGZpbGUgb2YgbGlzdCkgewogICAgaWYgKCEvXC54bWwkL2kudGVzdChmaWxlLm5hbWUpKSB7IFMuZXJyLnB1c2goYCR7ZmlsZS5uYW1lfTogbm90IGFuIC54bWwgZmlsZWApOyBjb250aW51ZTsgfQogICAgdHJ5IHsgY29uc3QgcCA9IHJlYWRGaWxlKGF3YWl0IGZpbGUudGV4dCgpLCBmaWxlLm5hbWUpOyBmdW5kKHAuaW52ZXN0b3IgfHwgZmlsZS5uYW1lLCBwLmludk5hbWUpW3Aua2luZF0gPSBwOyB9CiAgICBjYXRjaCAoZSkgeyBTLmVyci5wdXNoKGUubWVzc2FnZSk7IH0KICB9CiAgcmVuZGVyKCk7Cn0KY29uc3QgSUNPID0gewogIHVwOiAnPHBhdGggZD0iTTIxIDE1djRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ2LTQiLz48cG9seWxpbmUgcG9pbnRzPSIxNyA4IDEyIDMgNyA4Ii8+PGxpbmUgeDE9IjEyIiB4Mj0iMTIiIHkxPSIzIiB5Mj0iMTUiLz4nLAogIGRsOiAnPHBhdGggZD0iTTIxIDE1djRhMiAyIDAgMCAxLTIgMkg1YTIgMiAwIDAgMS0yLTJ2LTQiLz48cG9seWxpbmUgcG9pbnRzPSI3IDEwIDEyIDE1IDE3IDEwIi8+PGxpbmUgeDE9IjEyIiB4Mj0iMTIiIHkxPSIxNSIgeTI9IjMiLz4nLAogIGNoZWNrOiAnPHBhdGggZD0iTTIwIDYgOSAxN2wtNS01Ii8+JywgYWxlcnQ6ICc8Y2lyY2xlIGN4PSIxMiIgY3k9IjEyIiByPSIxMCIvPjxsaW5lIHgxPSIxMiIgeDI9IjEyIiB5MT0iOCIgeTI9IjEyIi8+PGxpbmUgeDE9IjEyIiB4Mj0iMTIuMDEiIHkxPSIxNiIgeTI9IjE2Ii8+JywKICB4OiAnPHBhdGggZD0iTTE4IDYgNiAxOCIvPjxwYXRoIGQ9Im02IDYgMTIgMTIiLz4nLCBsYXllcnM6ICc8cGF0aCBkPSJtMTIuODMgMi4xOGEyIDIgMCAwIDAtMS42NiAwTDIuNiA2LjA4YTEgMSAwIDAgMCAwIDEuODNsOC41OCAzLjkxYTIgMiAwIDAgMCAxLjY2IDBsOC41OC0zLjlhMSAxIDAgMCAwIDAtMS44M1oiLz48cGF0aCBkPSJtMjIgMTcuNjUtOS4xNyA0LjE2YTIgMiAwIDAgMS0xLjY2IDBMMiAxNy42NSIvPjxwYXRoIGQ9Im0yMiAxMi42NS05LjE3IDQuMTZhMiAyIDAgMCAxLTEuNjYgMEwyIDEyLjY1Ii8+Jwp9Owpjb25zdCBpYyA9IChuLCBzID0gMTYpID0+IGA8c3ZnIGNsYXNzPSJpYyIgd2lkdGg9IiR7c30iIGhlaWdodD0iJHtzfSIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9ImN1cnJlbnRDb2xvciIgc3Ryb2tlLXdpZHRoPSIyIiBzdHJva2UtbGluZWNhcD0icm91bmQiIHN0cm9rZS1saW5lam9pbj0icm91bmQiPiR7SUNPW25dfTwvc3ZnPmA7CmZ1bmN0aW9uIHJlbmRlcigpIHsKICBjb25zdCBmcyA9IFsuLi5TLmZ1bmRzLnZhbHVlcygpXTsKICAkKCcjZXJycycpLmlubmVySFRNTCA9IFMuZXJyLm1hcChlID0+IGA8ZGl2IGNsYXNzPSJib3ggYmFkIj4ke2ljKCdhbGVydCcpfTxzcGFuPiR7ZXNjKGUpfTwvc3Bhbj48L2Rpdj5gKS5qb2luKCcnKTsKICAkKCcjZnVuZHMnKS5pbm5lckhUTUwgPSBmcy5tYXAoRiA9PiB7CiAgICBjb25zdCBjcyA9IGNhc2VzKEYpLCBwID0gcGxhbihGKSwgb24gPSBwLmxvZy5maWx0ZXIoZSA9PiBlLnJvd3MpOwogICAgY29uc3QgaGVhZCA9IGA8ZGl2IGNsYXNzPSJmLWgiPjxkaXY+PGRpdiBjbGFzcz0iZi1pZCI+JHtlc2MoRi5pZCl9PC9kaXY+PGRpdiBjbGFzcz0iZi1uIj4ke2VzYyhGLm5hbWUgfHwgJycpfTwvZGl2PjwvZGl2PgogICAgICA8ZGl2IGNsYXNzPSJmLWZpbGVzIj4ke0YuVSA/IGA8c3BhbiBjbGFzcz0iY2hpcCBvayI+JHtpYygnY2hlY2snLCAxMil9IE5vdGlvbmFsIMK3ICR7Ri5VLmRhdGEubGVuZ3RofSByb3dzPC9zcGFuPmAgOiAnPHNwYW4gY2xhc3M9ImNoaXAgd2FybiI+Tm90aW9uYWwgbWlzc2luZzwvc3Bhbj4nfSR7Ri5SID8gYDxzcGFuIGNsYXNzPSJjaGlwIG9rIj4ke2ljKCdjaGVjaycsIDEyKX0gUmVhbGlzZWQgwrcgJHtGLlIuZGF0YS5sZW5ndGh9IHJvd3M8L3NwYW4+YCA6ICc8c3BhbiBjbGFzcz0iY2hpcCB3YXJuIj5SZWFsaXNlZCBtaXNzaW5nPC9zcGFuPid9CiAgICAgIDxidXR0b24gY2xhc3M9Imljb25idG4iIGRhdGEtYWN0PSJkcm9wIiBkYXRhLWlkPSIke2VzYyhGLmlkKX0iIHRpdGxlPSJSZW1vdmUiPiR7aWMoJ3gnLCAxNil9PC9idXR0b24+PC9kaXY+PC9kaXY+YDsKICAgIGlmICghRi5VIHx8ICFGLlIpIHJldHVybiBgPGRpdiBjbGFzcz0iY2FyZCI+JHtoZWFkfTxkaXYgY2xhc3M9Im5vdGUiPkFkZCBib3RoIGZpbGVzIG9mIHRoaXMgZnVuZCDigJQgdGhlIE5vdGlvbmFsIEdhaW5Mb3NzIGFuZCB0aGUgU2NyaXAgV2lzZSBHYWluTG9zcy48L2Rpdj48L2Rpdj5gOwogICAgY29uc3QgYmwgPSBib251c0xvdHMoRi5VKTsKICAgIGlmICghYmwubGVuZ3RoKSByZXR1cm4gYDxkaXYgY2xhc3M9ImNhcmQiPiR7aGVhZH08ZGl2IGNsYXNzPSJib3ggb2siPiR7aWMoJ2NoZWNrJyl9PHNwYW4+Tm8gYm9udXMgbG90IGluIHRoaXMgbm90aW9uYWwgKG5vIGxvdCB3aXRoIHB1cmNoYXNlIHJhdGUgMCkg4oCUIG5vdGhpbmcgdG8gZG8uPC9zcGFuPjwvZGl2PjwvZGl2PmA7CiAgICBjb25zdCBib2R5ID0gY3MubWFwKGMgPT4geyBjb25zdCB3ID0gYy5yZCA/IHdpbihjLnJkKSA6IG51bGw7CiAgICAgIHJldHVybiBgPGRpdiBjbGFzcz0iY2FzZSI+CiAgICAgICAgPGRpdiBjbGFzcz0iYy1oIj48ZGl2PjxiPiR7ZXNjKGMubmFtZSl9PC9iPiA8c3BhbiBjbGFzcz0ibW9ubyBtdXRlZCI+JHtlc2MoYy5pc2luKX08L3NwYW4+PGRpdiBjbGFzcz0ibXV0ZWQgc20iPkJvbnVzIGxvdCBvZiA8Yj4ke2ZtdE4oYy5xdHksIDApfTwvYj4gc2hhcmVzIGRhdGVkIDxiPiR7Zm10RChjLmxvdCl9PC9iPiR7Yy5uZWFyID8gJycgOiAnIMK3IG5vIGxvc3MtbWFraW5nIHNhbGUgbmVhciB0aGlzIGJvbnVzJ308L2Rpdj48L2Rpdj4KICAgICAgICAgICR7IWMucmQgPyAnPHNwYW4gY2xhc3M9ImNoaXAgd2FybiI+cmVjb3JkIGRhdGUgbmVlZGVkPC9zcGFuPicgOiAhYy5zYWxlcy5sZW5ndGggPyAnPHNwYW4gY2xhc3M9ImNoaXAiPmRvZXMgbm90IGFwcGx5PC9zcGFuPicgOiBjLm9uID8gJzxzcGFuIGNsYXNzPSJjaGlwIG9rIj5hcHBsaWVkPC9zcGFuPicgOiAnPHNwYW4gY2xhc3M9ImNoaXAgd2FybiI+dGljayB0byBhcHBseTwvc3Bhbj4nfTwvZGl2PgogICAgICAgIDxkaXYgY2xhc3M9InJkIj48bGFiZWw+UmVjb3JkIGRhdGUgPGlucHV0IHR5cGU9ImRhdGUiIGRhdGEtcmQ9IiR7ZXNjKEYuaWQpfXwke2Mua2V5fSIgdmFsdWU9IiR7Yy5yZH0iIG1heD0iJHtjLmxvdH0iPjwvbGFiZWw+CiAgICAgICAgICA8c3BhbiBjbGFzcz0ibXV0ZWQgc20iPkxvb2sgaXQgdXA6IDxhIGhyZWY9Imh0dHBzOi8vd3d3Lm5zZWluZGlhLmNvbS9jb21wYW5pZXMtbGlzdGluZy9jb3Jwb3JhdGUtZmlsaW5ncy1hY3Rpb25zIiB0YXJnZXQ9Il9ibGFuayIgcmVsPSJub29wZW5lciI+TlNFPC9hPiDCtyA8YSBocmVmPSJodHRwczovL3d3dy5ic2VpbmRpYS5jb20vY29ycG9yYXRlcy9jb3Jwb3JhdGVfYWN0LmFzcHgiIHRhcmdldD0iX2JsYW5rIiByZWw9Im5vb3BlbmVyIj5CU0U8L2E+IOKAlCByZW1lbWJlcmVkIG9uIHRoaXMgY29tcHV0ZXIgZm9yIG90aGVyIGZ1bmRzLjwvc3Bhbj48L2Rpdj4KICAgICAgICAkeyFjLnJkID8gJycgOiBgPGRpdiBjbGFzcz0ibm90ZSI+T3JpZ2luYWwgc2hhcmVzIGJvdWdodCA8Yj4ke2ZtdEQody5idXlGcm9tKX08L2I+IHRvIHRoZSBkYXkgYmVmb3JlIHRoZSByZWNvcmQgZGF0ZSwgc29sZCBhdCBhIGxvc3MgPGI+JHtmbXREKGMucmQpfTwvYj4gdG8gPGI+JHtmbXREKHcuc2FsZVRvKX08L2I+LjwvZGl2PgogICAgICAgICAgJHshYy5zYWxlcy5sZW5ndGggPyBgPGRpdiBjbGFzcz0iYm94IG9rIj4ke2ljKCdjaGVjaycpfTxzcGFuPk5vIHN1Y2ggc2FsZSBpbiB0aGUgcmVhbGlzZWQg4oCUIGJvbnVzIHN0cmlwcGluZyBkb2VzIG5vdCBhcHBseS48L3NwYW4+PC9kaXY+YCA6IGAKICAgICAgICAgIDx0YWJsZSBjbGFzcz0idCI+PHRoZWFkPjx0cj48dGg+Qm91Z2h0PC90aD48dGg+U29sZDwvdGg+PHRoIGNsYXNzPSJyIj5RdWFudGl0eTwvdGg+PHRoIGNsYXNzPSJyIj5Mb3NzPC90aD48L3RyPjwvdGhlYWQ+PHRib2R5PgogICAgICAgICAgICAke2Muc2FsZXMubWFwKHggPT4gYDx0cj48dGQ+JHtmbXREKHguYmRhdGUpfTwvdGQ+PHRkPiR7Zm10RCh4LnNkYXRlKX08L3RkPjx0ZCBjbGFzcz0iciI+JHtmbXROKHguc3F0eSwgMCl9PC90ZD48dGQgY2xhc3M9InIgYmFkIj4ke2ZtdE4obG9zcyh4KSwgMil9PC90ZD48L3RyPmApLmpvaW4oJycpfQogICAgICAgICAgICA8dHIgY2xhc3M9InRvdCI+PHRkIGNvbHNwYW49IjMiPlRvdGFsIGxvc3M8L3RkPjx0ZCBjbGFzcz0iciBiYWQiPiR7Zm10TihjLnRvdGFsLCAyKX08L3RkPjwvdHI+PC90Ym9keT48L3RhYmxlPgogICAgICAgICAgPGxhYmVsIGNsYXNzPSJ0aWNrIj48aW5wdXQgdHlwZT0iY2hlY2tib3giIGRhdGEtb249IiR7ZXNjKEYuaWQpfXwke2Mua2V5fSIgJHtjLm9uID8gJ2NoZWNrZWQnIDogJyd9PjxzcGFuPkFwcGx5IGJvbnVzIHN0cmlwcGluZyB0byA8Yj4ke2VzYyhjLm5hbWUpfTwvYj46IGlnbm9yZSB0aGlzIGxvc3Mgb2Yg4oK5ICR7Zm10TihjLnRvdGFsLCAyKX0gYW5kIGFkZCBpdCB0byB0aGUgY29zdCBvZiB0aGUgYm9udXMgc2hhcmVzIHN0aWxsIGhlbGQuPC9zcGFuPjwvbGFiZWw+YH1gfQogICAgICA8L2Rpdj5gOyB9KS5qb2luKCcnKSB8fCBgPGRpdiBjbGFzcz0ibm90ZSI+VGhlcmUgYXJlICR7YmwubGVuZ3RofSBib251cyBsb3QocyksIGJ1dCBubyBsb3NzLW1ha2luZyBzYWxlIG9mIHRoZSBzYW1lIHN0b2NrIG5lYXIgdGhlIGJvbnVzIOKAlCBub3RoaW5nIHRvIGRvLjwvZGl2PmA7CiAgICBjb25zdCBlZmYgPSBvbi5sZW5ndGggPyBgPGRpdiBjbGFzcz0iYm94IG9rIj4ke2ljKCdjaGVjaycpfTxzcGFuPiR7b24ubWFwKGUgPT4gYDxiPiR7ZXNjKGUubmFtZSl9PC9iPjogJHtlLnJvd3N9IHJlYWxpc2VkIGxvc3Mgcm93KHMpIHNldCB0byAwIMK3IOKCuSAke2ZtdE4oZS5pZ25vcmVkLCAyKX0gYWRkZWQgdG8gdGhlIGNvc3Qgb2YgJHtlLmxvdHMubWFwKGwgPT4gYCR7bC53ID09PSAnVScgPyAndW5yZWFsaXNlZCcgOiAncmVhbGlzZWQnfSBib251cyBsb3Qgb2YgJHtmbXROKGwucXR5LCAwKX0gc2ggKCske2ZtdE4obC5hZGQsIDIpfSlgKS5qb2luKCcsICcpfSR7ZS5za2lwcGVkID8gYCDCtyAke2Uuc2tpcHBlZH0gc2FsZShzKSBrZXB0IGFzIGxvc3Mg4oCUIG5vIGJvbnVzIHNoYXJlcyBvZiB0aGF0IGFsbG90bWVudCBoZWxkIG9uIHRoZSBzYWxlIGRhdGVgIDogJyd9YCkuam9pbignPGJyPicpfTwvc3Bhbj48L2Rpdj5gIDogJyc7CiAgICByZXR1cm4gYDxkaXYgY2xhc3M9ImNhcmQiPiR7aGVhZH0ke2JvZHl9JHtlZmZ9CiAgICAgIDxkaXYgY2xhc3M9ImYtZm9vdCI+PGJ1dHRvbiBjbGFzcz0iYnRuIiBkYXRhLWFjdD0iZGwiIGRhdGEtaWQ9IiR7ZXNjKEYuaWQpfSIgZGF0YS1rPSJVIiAke29uLmxlbmd0aCA/ICcnIDogJ2Rpc2FibGVkJ30+JHtpYygnZGwnLCAxNSl9IE5vdGlvbmFsIC54bWw8L2J1dHRvbj48YnV0dG9uIGNsYXNzPSJidG4iIGRhdGEtYWN0PSJkbCIgZGF0YS1pZD0iJHtlc2MoRi5pZCl9IiBkYXRhLWs9IlIiICR7b24ubGVuZ3RoID8gJycgOiAnZGlzYWJsZWQnfT4ke2ljKCdkbCcsIDE1KX0gUmVhbGlzZWQgLnhtbDwvYnV0dG9uPjwvZGl2PjwvZGl2PmA7CiAgfSkuam9pbignJyk7CiAgJCgnI2VtcHR5JykuY2xhc3NMaXN0LnRvZ2dsZSgnaGlkZGVuJywgZnMubGVuZ3RoID4gMCk7CiAgJCgnI2RsQWxsJykuY2xhc3NMaXN0LnRvZ2dsZSgnaGlkZGVuJywgIWZzLnNvbWUoRiA9PiBwbGFuKEYpLmxvZy5zb21lKGUgPT4gZS5yb3dzKSkpOwp9CmNvbnN0IG91dE5hbWUgPSBuID0+IG4ucmVwbGFjZSgvKFwueG1sKT8kL2ksICcgLSBib251cyBzdHJpcHBlZC54bWwnKTsKZnVuY3Rpb24gZG93bmxvYWQodGV4dCwgbmFtZSkgeyBjb25zdCBhID0gZG9jdW1lbnQuY3JlYXRlRWxlbWVudCgnYScpOyBhLmhyZWYgPSBVUkwuY3JlYXRlT2JqZWN0VVJMKG5ldyBCbG9iKFt0ZXh0XSwgeyB0eXBlOiAnYXBwbGljYXRpb24veG1sJyB9KSk7IGEuZG93bmxvYWQgPSBuYW1lOyBkb2N1bWVudC5ib2R5LmFwcGVuZENoaWxkKGEpOyBhLmNsaWNrKCk7IHNldFRpbWVvdXQoKCkgPT4geyBVUkwucmV2b2tlT2JqZWN0VVJMKGEuaHJlZik7IGEucmVtb3ZlKCk7IH0sIDE1MDApOyB9CmZ1bmN0aW9uIGRsKEYsIGspIHsgY29uc3QgcCA9IHBsYW4oRiksIGZpbGUgPSBGW2tdOyBjb25zdCB3ID0gd3JpdGVCYWNrKGZpbGUsIHBba10pOyBkb3dubG9hZCh3LnRleHQsIG91dE5hbWUoZmlsZS5maWxlTmFtZSkpOyB9Cgpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdjbGljaycsIGUgPT4gewogIGNvbnN0IGEgPSBlLnRhcmdldC5jbG9zZXN0KCdbZGF0YS1hY3RdJyk7IGlmICghYSkgcmV0dXJuOwogIGNvbnN0IEYgPSBhLmRhdGFzZXQuaWQgPyBTLmZ1bmRzLmdldChhLmRhdGFzZXQuaWQpIDogbnVsbDsKICBpZiAoYS5kYXRhc2V0LmFjdCA9PT0gJ3BpY2snKSAkKCcjZmlsZScpLmNsaWNrKCk7CiAgaWYgKGEuZGF0YXNldC5hY3QgPT09ICdkcm9wJyAmJiBGKSB7IFMuZnVuZHMuZGVsZXRlKEYuaWQpOyByZW5kZXIoKTsgfQogIGlmIChhLmRhdGFzZXQuYWN0ID09PSAnZGwnICYmIEYpIGRsKEYsIGEuZGF0YXNldC5rKTsKICBpZiAoYS5kYXRhc2V0LmFjdCA9PT0gJ2RsYWxsJykgeyBsZXQgaSA9IDA7IFMuZnVuZHMuZm9yRWFjaChGID0+IHsgaWYgKHBsYW4oRikubG9nLnNvbWUoeCA9PiB4LnJvd3MpKSBbJ1UnLCAnUiddLmZvckVhY2goayA9PiBzZXRUaW1lb3V0KCgpID0+IGRsKEYsIGspLCAzNTAgKiBpKyspKTsgfSk7IH0KICBpZiAoYS5kYXRhc2V0LmFjdCA9PT0gJ2NsZWFyJykgeyBTLmZ1bmRzLmNsZWFyKCk7IFMuZXJyID0gW107IHJlbmRlcigpOyB9Cn0pOwpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdjaGFuZ2UnLCBlID0+IHsKICBjb25zdCB0ID0gZS50YXJnZXQ7CiAgaWYgKHQuaWQgPT09ICdmaWxlJyAmJiB0LmZpbGVzLmxlbmd0aCkgeyBhZGRGaWxlcyhbLi4udC5maWxlc10pOyB0LnZhbHVlID0gJyc7IHJldHVybjsgfQogIGlmICh0LmRhdGFzZXQucmQpIHsgY29uc3QgW2lkLCBrZXldID0gdC5kYXRhc2V0LnJkLnNwbGl0KCd8JyksIEYgPSBTLmZ1bmRzLmdldChpZCk7IEYucmRba2V5XSA9IHQudmFsdWU7CiAgICBjb25zdCBhbGwgPSBsc0dldCgnZ21rLWJzLXJkJywge30pOyBpZiAodC52YWx1ZSkgYWxsW2tleV0gPSB0LnZhbHVlOyBlbHNlIGRlbGV0ZSBhbGxba2V5XTsgbHNTZXQoJ2dtay1icy1yZCcsIGFsbCk7CiAgICBTLmZ1bmRzLmZvckVhY2goRyA9PiB7IGlmIChHICE9PSBGICYmIHQudmFsdWUgJiYgIUcucmRba2V5XSkgRy5yZFtrZXldID0gdC52YWx1ZTsgfSk7IHJlbmRlcigpOyB9CiAgaWYgKHQuZGF0YXNldC5vbikgeyBjb25zdCBbaWQsIGtleV0gPSB0LmRhdGFzZXQub24uc3BsaXQoJ3wnKTsgUy5mdW5kcy5nZXQoaWQpLm9uW2tleV0gPSB0LmNoZWNrZWQ7IHJlbmRlcigpOyB9Cn0pOwpbJ2RyYWdvdmVyJywgJ2RyYWdlbnRlciddLmZvckVhY2goZXYgPT4gZG9jdW1lbnQuYWRkRXZlbnRMaXN0ZW5lcihldiwgZSA9PiB7IGUucHJldmVudERlZmF1bHQoKTsgZG9jdW1lbnQuYm9keS5jbGFzc0xpc3QuYWRkKCdkcm9wcGluZycpOyB9KSk7ClsnZHJhZ2xlYXZlJywgJ2Ryb3AnXS5mb3JFYWNoKGV2ID0+IGRvY3VtZW50LmFkZEV2ZW50TGlzdGVuZXIoZXYsIGUgPT4geyBlLnByZXZlbnREZWZhdWx0KCk7IGlmIChldiA9PT0gJ2Ryb3AnIHx8ICFlLnJlbGF0ZWRUYXJnZXQpIGRvY3VtZW50LmJvZHkuY2xhc3NMaXN0LnJlbW92ZSgnZHJvcHBpbmcnKTsgfSkpOwpkb2N1bWVudC5hZGRFdmVudExpc3RlbmVyKCdkcm9wJywgZSA9PiB7IGlmIChlLmRhdGFUcmFuc2Zlci5maWxlcy5sZW5ndGgpIGFkZEZpbGVzKFsuLi5lLmRhdGFUcmFuc2Zlci5maWxlc10pOyB9KTsKZG9jdW1lbnQucXVlcnlTZWxlY3RvckFsbCgnW2RhdGEtaWNdJykuZm9yRWFjaChlbCA9PiB7IGVsLm91dGVySFRNTCA9IGljKGVsLmRhdGFzZXQuaWMsICtlbC5kYXRhc2V0LnMgfHwgMTYpOyB9KTsKcmVuZGVyKCk7Cgo8L3NjcmlwdD4KPC9ib2R5Pgo8L2h0bWw+Cg==</script>
+<script>/* Team password gate. Keeps casual users out; the file itself is not encrypted. The password is stored only as a SHA-256 hash. */
+(function () {
+  var H = '6eac02c2ab0dc9378be87d5d04da2fd747fb2340dad4977778defee7da92f657';
+  function sha256(str) {
+    var K = [0x428a2f98,0x71374491,0xb5c0fbcf,0xe9b5dba5,0x3956c25b,0x59f111f1,0x923f82a4,0xab1c5ed5,0xd807aa98,0x12835b01,0x243185be,0x550c7dc3,0x72be5d74,0x80deb1fe,0x9bdc06a7,0xc19bf174,0xe49b69c1,0xefbe4786,0x0fc19dc6,0x240ca1cc,0x2de92c6f,0x4a7484aa,0x5cb0a9dc,0x76f988da,0x983e5152,0xa831c66d,0xb00327c8,0xbf597fc7,0xc6e00bf3,0xd5a79147,0x06ca6351,0x14292967,0x27b70a85,0x2e1b2138,0x4d2c6dfc,0x53380d13,0x650a7354,0x766a0abb,0x81c2c92e,0x92722c85,0xa2bfe8a1,0xa81a664b,0xc24b8b70,0xc76c51a3,0xd192e819,0xd6990624,0xf40e3585,0x106aa070,0x19a4c116,0x1e376c08,0x2748774c,0x34b0bcb5,0x391c0cb3,0x4ed8aa4a,0x5b9cca4f,0x682e6ff3,0x748f82ee,0x78a5636f,0x84c87814,0x8cc70208,0x90befffa,0xa4506ceb,0xbef9a3f7,0xc67178f2];
+    var h = [0x6a09e667,0xbb67ae85,0x3c6ef372,0xa54ff53a,0x510e527f,0x9b05688c,0x1f83d9ab,0x5be0cd19];
+    var b = unescape(encodeURIComponent(str)), n = b.length, l = ((n + 9 + 63) >> 6) << 4, w = new Array(l).fill(0), i;
+    for (i = 0; i < n; i++) w[i >> 2] |= b.charCodeAt(i) << (24 - (i % 4) * 8);
+    w[n >> 2] |= 0x80 << (24 - (n % 4) * 8); w[l - 1] = n * 8;
+    var r = function (x, k) { return (x >>> k) | (x << (32 - k)); };
+    for (i = 0; i < l; i += 16) {
+      var W = w.slice(i, i + 16), a = h[0], bb = h[1], c = h[2], d = h[3], e = h[4], f = h[5], g = h[6], hh = h[7];
+      for (var t = 0; t < 64; t++) {
+        if (t >= 16) { var s0 = r(W[t - 15], 7) ^ r(W[t - 15], 18) ^ (W[t - 15] >>> 3), s1 = r(W[t - 2], 17) ^ r(W[t - 2], 19) ^ (W[t - 2] >>> 10); W[t] = (W[t - 16] + s0 + W[t - 7] + s1) | 0; }
+        var t1 = (hh + (r(e, 6) ^ r(e, 11) ^ r(e, 25)) + ((e & f) ^ (~e & g)) + K[t] + W[t]) | 0, t2 = ((r(a, 2) ^ r(a, 13) ^ r(a, 22)) + ((a & bb) ^ (a & c) ^ (bb & c))) | 0;
+        hh = g; g = f; f = e; e = (d + t1) | 0; d = c; c = bb; bb = a; a = (t1 + t2) | 0;
+      }
+      h[0] = (h[0] + a) | 0; h[1] = (h[1] + bb) | 0; h[2] = (h[2] + c) | 0; h[3] = (h[3] + d) | 0; h[4] = (h[4] + e) | 0; h[5] = (h[5] + f) | 0; h[6] = (h[6] + g) | 0; h[7] = (h[7] + hh) | 0;
+    }
+    return h.map(function (x) { return ('00000000' + (x >>> 0).toString(16)).slice(-8); }).join('');
+  }
+  var gate = document.getElementById('gate'), shell = document.querySelector('.shell');
+  function open() { gate.remove(); shell.removeAttribute('inert'); try { sessionStorage.setItem('gmk-ds-ok', H); } catch (e) {} }
+  var ok = false; try { ok = sessionStorage.getItem('gmk-ds-ok') === H; } catch (e) {}
+  if (ok) { open(); return; }
+  var inp = document.getElementById('gateP'), err = document.getElementById('gateE');
+  setTimeout(function () { inp.focus(); }, 0);
+  document.getElementById('gateF').addEventListener('submit', function (e) {
+    e.preventDefault();
+    if (sha256(inp.value.trim()) === H) open();
+    else { err.textContent = 'That password is not right. Try again.'; inp.value = ''; inp.focus(); }
+  });
+})();
+</script>
 <script>{
 const $ = s => document.querySelector(s);
 const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[c]));
@@ -2164,8 +2798,13 @@ try {
 } catch (e) { console.warn(e); }
 
 /* tabs */
-const tabs = [['tab-ey', 'ey'], ['tab-dl', 'deloitte'], ['tab-kb', 'kotak']];
-function showTab(id) { for (const [t, p] of tabs) { const on = t === id; $('#' + t).setAttribute('aria-selected', on); $('#' + p).hidden = !on; } }
+const tabs = [['tab-ey', 'ey'], ['tab-dl', 'deloitte'], ['tab-kb', 'kotak'], ['tab-bf', 'bofa'], ['tab-ct', 'citi'], ['tab-bs', 'bonus']];
+function showTab(id) { for (const [t, p] of tabs) { const on = t === id; $('#' + t).setAttribute('aria-selected', on); $('#' + p).hidden = !on; } if (id === 'tab-bs') loadBonus(); }
+function loadBonus() {
+  const f = $('#bonusFrame'); if (!f || f.dataset.loaded) return;
+  try { const bin = atob($('#bonusSrc').textContent.trim()); const u8 = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u8[i] = bin.charCodeAt(i); let html = new TextDecoder('utf-8').decode(u8); html = html.replace('</head>', '<style>:root{--faint:#a8918f;--brand:#8c4a52;--brand-2:#b76e79;--brand-soft:#f8ece8;--line:#eedfda;--text:#2b1d21;--muted:#7a6267;--bg:#faf5f3;--grad-brand:linear-gradient(135deg,#7d3f4a 0%,#b06a73 48%,#dba590 100%)}body{background:radial-gradient(1000px 500px at 0% 0%,#f6e2dc 0%,transparent 60%),radial-gradient(900px 500px at 100% 0%,#fbeee4 0%,transparent 55%),#faf5f3!important}h1,.bt{font-family:Georgia,\'Times New Roman\',serif!important;font-weight:700!important}.top{background:rgba(255,250,248,.88)!important}.drop{border-color:#e6cfc8!important}.card{border-color:#efdcd5!important}.logo{box-shadow:0 8px 20px rgba(140,74,82,.35)!important}.btn.primary{box-shadow:0 6px 16px rgba(140,74,82,.3)!important}.tick input{accent-color:#b76e79!important}</style></head>'); f.srcdoc = html; f.dataset.loaded = '1'; }
+  catch (e) { f.srcdoc = '<p style="font:14px system-ui;padding:20px">Bonus Stripping could not load: ' + String(e.message || e).replace(/</g, '&lt;') + '</p>'; }
+}
 for (const [t] of tabs) $('#' + t).addEventListener('click', () => showTab(t));
 document.querySelector('.heads').addEventListener('keydown', e => { if (e.key === 'ArrowRight' || e.key === 'ArrowLeft') { const cur = tabs.findIndex(([t]) => $('#' + t).getAttribute('aria-selected') === 'true'); const nx = tabs[(cur + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length][0]; showTab(nx); $('#' + nx).focus(); } });
 
@@ -2277,11 +2916,37 @@ const KBCFG = {
   }
 };
 
+const gv = (arr, re) => (arr.find(x => re.test(x.label)) || {}).total;
+const BFCFG = {
+  noun: 'statement',
+  lib: () => GMKBF, short: 'BF', lines: R => R.A.length + R.B.length + R.C.length + R.D.length, regName: 'BofA CF batch register', zipName: 'BofA CF statements to Excel',
+  recognised: R => R.pageTypes.some(t => /^[A-J]$/.test(t)),
+  sub: R => 'Client ' + (R.info.clientCode || '—'), search: R => [R.info.client, R.info.clientCode, R.info.dateText].join(' '), sub2: R => esc(R.info.dateText || ''),
+  contents: R => ['(A) ' + R.A.length + ' · (B) ' + R.B.length + ' trades', '(C) ' + R.C.length + ' futures · (D) ' + R.D.length + ' options'],
+  kv: R => {
+    const T = R.totals.C.find(x => /Total for the day/i.test(x.label)), kv = [];
+    if (T) kv.push(['(C) MTM gain / loss', N(T.nums[1], 2)]);
+    for (const [k, re] of [['Option premium', /Premium/], ['Brokerage + GST', /^Brokerage/], ['STT', /Security Transaction Tax/], ['Excess / (deficit)', /^Excess/]]) { const v = gv(R.G, re); if (v != null) kv.push([k, N(v, 2)]); }
+    const tc = gv(R.E, /^Total Collateral Available/), tm = gv(R.F, /^Total Margin/), ex = gv(R.F, /^Collateral Excess/);
+    if (tc != null) kv.push(['Total collateral', N(tc, 2)]); if (tm != null) kv.push(['Total margin', N(tm, 2)]); if (ex != null) kv.push(['Collateral excess / deficit', N(ex, 2)]);
+    return kv;
+  }
+};
+const CTCFG = {
+  noun: 'statement', text: true, ext: /\.txt$/i, kind: 'text file', kinds: '.txt files',
+  lib: () => GMKCT, short: 'CT', lines: R => R.rows.length, regName: 'Citi TXT batch register', zipName: 'Citi statements to Excel',
+  recognised: R => R.rows.length > 0,
+  size: R => R.lineCount.toLocaleString('en-US') + ' lines',
+  sub: R => R.info.accountNo || '—', search: R => [R.info.clientName, R.info.accountNo, R.info.periodText].join(' '), sub2: R => esc(R.info.periodText || ''),
+  contents: R => ['Citi TXT', R.rows.length + ' transactions · ' + R.tot.nDr + ' Dr / ' + R.tot.nCr + ' Cr'],
+  kv: R => [['Account No.', R.info.accountNo || 'not in file'], ['Currency', R.info.currency || 'not in file'], ['Opening balance', N(R.openingUsed, 2) + (R.openingDerived ? ' (worked back)' : '')], ['Total debits', N(R.tot.dr, 2)], ['Total credits', N(R.tot.cr, 2)], ['Closing balance', N(R.closing, 2)]]
+};
+
 function Head(sec, cfg, otherLib) {
   const q = r => sec.querySelector('[data-r="' + r + '"]');
   const K = k => sec.querySelector('[data-k="' + k + '"]');
   const items = [], open = new Set(); let busy = false, filter = 'all', term = '';
-  const drop = q('drop');
+  const drop = q('drop'), emptyHtml = q('list').innerHTML;
   ['dragenter', 'dragover'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.add('on'); }));
   ['dragleave', 'drop'].forEach(ev => drop.addEventListener(ev, e => { e.preventDefault(); drop.classList.remove('on'); }));
   drop.addEventListener('drop', async e => addFiles(await filesFromDrop(e.dataTransfer)));
@@ -2297,27 +2962,34 @@ function Head(sec, cfg, otherLib) {
   const state = it => it.status === 'error' ? 'er' : it.status !== 'done' ? 'rd' : it.R.checks.some(c => c.status === 'CHECK') ? 'ck' : 'ok';
 
   function addFiles(list) {
-    const pdfs = list.filter(f => /\.pdf$/i.test(f.name));
-    if (!pdfs.length) { say(list.length ? 'No PDF files in that selection.' : ''); return; }
+    const ext = cfg.ext || /\.pdf$/i, kinds = cfg.kinds || 'PDFs';
+    const pdfs = list.filter(f => ext.test(f.name));
+    if (!pdfs.length) { say(list.length ? 'No ' + kinds + ' in that selection.' : ''); return; }
     for (const f of pdfs) items.push({id: ++seq, file: f, status: 'queued', pct: 0, note: 'Waiting in queue'});
-    say(pdfs.length + ' PDF' + (pdfs.length > 1 ? 's' : '') + ' added.');
+    say(pdfs.length + ' ' + (pdfs.length > 1 ? kinds : (cfg.kind || 'PDF')) + ' added.');
     render(); pump();
   }
   async function pump() {
     if (busy) return;
     const it = items.find(x => x.status === 'queued'); if (!it) { render(); return; }
-    busy = true; it.status = 'reading'; it.note = 'Opening PDF'; render();
+    busy = true; it.status = 'reading'; it.note = cfg.text ? 'Opening file' : 'Opening PDF'; render();
     try {
+      if (cfg.text) {
+        const R = cfg.lib().parse(await it.file.text(), it.file.name);
+        if (!cfg.recognised(R)) throw new Error('No transactions found in the Citi layout ("  dd.Mon yyyy  description  amount"). Is this a Citi .txt statement?');
+        it.R = R; it.out = uniqueName(cfg.lib().outName(R), it); it.status = 'done'; busy = false; render(); pump(); return;
+      }
       const pages = await readPages(it, paintProgress);
       const p1 = (pages[0] ? pages[0].items.map(i => i.s).join(' ') : '');
       if (cfg !== KBCFG && /Cust\.Reln\.No/i.test(p1) && /Withdrawal \(Dr\)|Deposit \(Cr\)/i.test(p1)) throw new Error('This looks like a Kotak bank statement. Add it under the Kotak Bank head.');
+      if (cfg !== BFCFG && GMKBF.looksLike(p1)) throw new Error('This looks like a BofA CF statement. Add it under the BofA CF Statement head.');
       const R = cfg.lib().parse(pages, it.file.name);
       const isDL = /Deloitte Haskins|REF NO\s*:/i.test(p1);
       if (!cfg.recognised(R, isDL)) {
         const all = pages.map(p => p.items.map(i => i.s).join(' ')).join(' ');
         const isEY = !isDL && /Ernst & Young|Custodian Client Id|Yours faithfully/i.test(all);
-        let hint = cfg === KBCFG ? 'No Kotak statement pages in this PDF (the Period / Account No / Balance header was not found).' : 'No recognisable certificate pages in this PDF.';
-        if (cfg === KBCFG) { if (isDL) hint = 'This looks like a Deloitte advice. Add it under the Deloitte head.'; else if (isEY) hint = 'This looks like an EY certificate. Add it under the EY head.'; }
+        let hint = cfg === KBCFG ? 'No Kotak statement pages in this PDF (the Period / Account No / Balance header was not found).' : cfg === BFCFG ? 'No BofA CF statement sections in this PDF (no "(A)" to "(J)" section titles found).' : 'No recognisable certificate pages in this PDF.';
+        if (cfg === KBCFG || cfg === BFCFG) { if (isDL) hint = 'This looks like a Deloitte advice. Add it under the Deloitte head.'; else if (isEY) hint = 'This looks like an EY certificate. Add it under the EY head.'; }
         else if (cfg === EYCFG ? isDL : isEY) hint = cfg.other;
         throw new Error(hint);
       }
@@ -2347,7 +3019,7 @@ function Head(sec, cfg, otherLib) {
     const done = items.filter(x => x.status === 'done');
     const ok = done.filter(x => state(x) === 'ok').length, ck = done.length - ok, err = items.filter(x => x.status === 'error').length, wait = items.length - done.length - err;
     K('all').textContent = items.length;
-    K('allS').textContent = items.length ? (wait ? wait + ' still reading' : done.length + ' converted' + (err ? ', ' + err + ' not read' : '')) : 'Drop PDFs below to start';
+    K('allS').textContent = items.length ? (wait ? wait + ' still reading' : done.length + ' converted' + (err ? ', ' + err + ' not read' : '')) : 'Drop files below to start';
     K('ok').textContent = ok; K('ck').textContent = ck;
     K('lines').textContent = done.reduce((a, x) => a + cfg.lines(x.R), 0).toLocaleString('en-US');
     const c = document.querySelector('[data-count="' + sec.id + '"]'); if (c) c.textContent = items.length;
@@ -2359,7 +3031,7 @@ function Head(sec, cfg, otherLib) {
   }
   function renderList() {
     const L = q('list');
-    if (!items.length) { L.innerHTML = cfg === KBCFG ? '<div class="empty"><b>No statements yet</b>Each PDF you add is read in turn, tied back to its Statement Summary, and turned into one Excel file.</div>' : '<div class="empty"><b>No certificates yet</b>Each PDF you add is read in turn, tied back to its printed totals, and turned into one Excel file.</div>'; return; }
+    if (!items.length) { L.innerHTML = emptyHtml; return; }
     const vis = items.filter(it => (filter === 'all' || state(it) === filter) && (!term || [it.file.name, it.R && it.R.info.clientName, it.R && cfg.sub(it.R), it.R && cfg.search ? cfg.search(it.R) : ''].join(' ').toLowerCase().includes(term)));
     L.innerHTML = vis.length ? vis.map(cardHtml).join('') : '<div class="empty"><b>Nothing matches</b>Change the filter or the search.</div>';
   }
@@ -2371,7 +3043,7 @@ function Head(sec, cfg, otherLib) {
       (it.status === 'reading' || it.status === 'queued' ? '<div class="prog"><i data-p="' + it.id + '" style="width:' + Math.round(it.pct * 100) + '%"></i></div><div class="sub" data-n="' + it.id + '">' + esc(it.note) + '</div>' : '') +
       (it.status === 'error' ? '<div class="sub" style="color:var(--ert)">' + esc(it.err) + '</div>' : '') + '</div>';
     h += '<div class="meta">' + (d ? '<b>' + esc(cfg.sub(R)) + '</b><span class="sub">' + cfg.sub2(R) + '</span>' : '') + '</div>';
-    if (d) { const [tag, txt] = cfg.contents(R); h += '<div class="cont"><span class="tag">' + esc(tag) + '</span><span class="sub">' + esc(txt) + '</span><div class="sub">' + R.pages + ' pages</div></div>'; } else h += '<div class="cont"></div>';
+    if (d) { const [tag, txt] = cfg.contents(R); h += '<div class="cont"><span class="tag">' + esc(tag) + '</span><span class="sub">' + esc(txt) + '</span><div class="sub">' + (cfg.size ? cfg.size(R) : R.pages + ' pages') + '</div></div>'; } else h += '<div class="cont"></div>';
     h += '<div class="acts">' + chip(it) + (d ? '<button class="sb pri" data-a="dl" data-id="' + it.id + '">Excel</button><button class="sb" data-a="tg" data-id="' + it.id + '" aria-expanded="' + open.has(it.id) + '">' + (open.has(it.id) ? 'Hide' : 'Checks') + '</button>' : '') +
       (it.status !== 'reading' ? '<button class="sb x" data-a="rm" data-id="' + it.id + '" aria-label="Remove ' + esc(it.file.name) + '">✕</button>' : '') + '</div></div>';
     if (d && open.has(it.id)) h += detail(it);
@@ -2380,8 +3052,8 @@ function Head(sec, cfg, otherLib) {
   function detail(it) {
     const R = it.R;
     const ck = R.checks.map(c => { const k = c.status === 'OK' ? 'ok' : c.status === 'CHECK' ? 'ck' : 'wt'; return '<li><span class="ico ' + k + '">' + (k === 'ok' ? '✓' : k === 'ck' ? '!' : '–') + '</span><span><b>' + esc(c.name) + '</b><span class="d">' + esc(c.detail) + '</span></span></li>'; }).join('');
-    return '<div class="det"><div><h3>Checks against the PDF</h3><ul class="cks">' + ck + '</ul></div><div><h3>Key figures as printed</h3><dl class="kv">' + cfg.kv(R).map(([k, v]) => '<dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd>').join('') +
-      '</dl><div class="pg"><b>Pages read:</b> ' + pageList(R, cfg.lib().TYPE_NAMES) + '</div><div class="pg"><b>Excel file:</b> ' + esc(it.out) + '</div></div></div>';
+    return '<div class="det"><div><h3>Checks against the ' + (cfg.text ? 'file' : 'PDF') + '</h3><ul class="cks">' + ck + '</ul></div><div><h3>Key figures as printed</h3><dl class="kv">' + cfg.kv(R).map(([k, v]) => '<dt>' + esc(k) + '</dt><dd>' + esc(v) + '</dd>').join('') +
+      '</dl><div class="pg"><b>' + (cfg.text ? 'Read:</b> ' + esc(cfg.size(R)) : 'Pages read:</b> ' + pageList(R, cfg.lib().TYPE_NAMES)) + '</div><div class="pg"><b>Excel file:</b> ' + esc(it.out) + '</div></div></div>';
   }
   function paintProgress(it) { const b = sec.querySelector('[data-p="' + it.id + '"]'), n = sec.querySelector('[data-n="' + it.id + '"]'); if (b) b.style.width = Math.round(it.pct * 100) + '%'; if (n) n.textContent = it.note; }
 
@@ -2444,8 +3116,8 @@ function zip(files) {
   return new Blob(parts.concat(cen, [new Uint8Array(end.buffer)]));
 }
 
-if (typeof pdfjsLib === 'undefined' || typeof ExcelJS === 'undefined' || typeof GMKEY === 'undefined' || typeof GMKDL === 'undefined' || typeof GMKKB === 'undefined') { const m = document.querySelector('.ph p'); if (m) m.textContent = 'A built-in library did not load. Re-download this HTML file and open it again.'; }
-else { Head($('#ey'), EYCFG, () => GMKDL); Head($('#deloitte'), DLCFG, () => GMKEY); Head($('#kotak'), KBCFG, () => GMKEY); }
+if (typeof pdfjsLib === 'undefined' || typeof ExcelJS === 'undefined' || typeof GMKEY === 'undefined' || typeof GMKDL === 'undefined' || typeof GMKKB === 'undefined' || typeof GMKBF === 'undefined' || typeof GMKCT === 'undefined') { const m = document.querySelector('.ph p'); if (m) m.textContent = 'A built-in library did not load. Re-download this HTML file and open it again.'; }
+else { Head($('#ey'), EYCFG, () => GMKDL); Head($('#deloitte'), DLCFG, () => GMKEY); Head($('#kotak'), KBCFG, () => GMKEY); Head($('#bofa'), BFCFG, () => GMKEY); Head($('#citi'), CTCFG, () => GMKEY); }
 }
 </script>
 </body>
